@@ -134,6 +134,11 @@ def auto_layout(units, carry):
     return out
 
 
+def pending_name(kind, key):
+    print(f"名称待核实：{kind} ID {key}")
+    return f"{kind}名称待核实"
+
+
 def trait_chips(traits, items):
     out = []
     for t in traits or []:
@@ -141,7 +146,7 @@ def trait_chips(traits, items):
         if num <= 1:
             continue
         tr = items.get(t.get("trait_id")) or {}
-        out.append({"name": tr.get("name") or "羁绊名称待核实", "num": num,
+        out.append({"name": tr.get("name") or pending_name("羁绊", t.get("trait_id")), "num": num,
                     "img": tr.get("imagePath")})
     out.sort(key=lambda x: -x["num"])
     return out
@@ -151,8 +156,8 @@ def equip_icons(keys, eq_by_key):
     out = []
     for k in keys or []:
         e = eq_by_key.get(k)
-        if e and e.get("imagePath"):
-            out.append({"name": e["name"], "img": e["imagePath"]})
+        name = (e or {}).get("name") or pending_name("装备", k)
+        out.append({"name": name, "img": (e or {}).get("imagePath")})
     return out
 
 
@@ -258,9 +263,8 @@ def prepare():
         for a in (det.get("augment_data") or [])[:4]:
             h = hex_by_key.get(a.get("rune_id")) or {}
             info = a.get("info") or {}
-            if not h.get("name"):
-                continue
-            augs.append({"name": h["name"], "img": h.get("imgUrl"),
+            name = h.get("name") or pending_name("强化符文", a.get("rune_id"))
+            augs.append({"name": name, "img": h.get("imgUrl"),
                          "avg": float(info.get("avg_rank") or 0)})
 
         auto_board = False
@@ -288,7 +292,8 @@ def prepare():
             "avg": float(rk.get("avg_rank") or 0),
             "delta": float(rk.get("avg_rank_delta") or 0),
             "useNum": comp_s,
-            "dataVersion": "国服腾讯 " + (raw.get("version") or "版本未知"),
+            "dataVersion": "国服腾讯 " + (raw.get("version") or "版本未知")
+                           + " · 统计 " + (raw.get("date") or "日期未知"),
             "rosterIds": lu.get("chess_ids") or [],
             "carryId": carry_ch.get("hero_EN_name") or "",
             "top4Comparable": 0 <= int(rk.get("top4_cnt") or 0) <= comp_s,
@@ -451,11 +456,11 @@ body{background:var(--bg);color:var(--ink);
 .row .cf{width:40px;height:40px;border-radius:10px;overflow:hidden;border:2px solid var(--accent);
   background:#f7dfe4}
 .row .cf img{width:100%;height:100%;object-fit:cover;display:block}
-.row .nm{font-size:13px;font-weight:600;line-height:1.35}
+.row .nm{font-size:17px;font-weight:600;line-height:1.35}
 .row .tg{font-size:11px;color:var(--ink-3);margin-top:1px}
 .row .trs{display:flex;gap:4px;flex-wrap:wrap}
 .row .trs img{width:22px;height:22px;display:block;border-radius:50%;background:#6b4a53;padding:2px}
-.row .num{font-size:14px;font-weight:650;font-variant-numeric:tabular-nums;text-align:right}
+.row .num{font-size:17px;font-weight:650;font-variant-numeric:tabular-nums;text-align:right}
 .row .num small{display:block;font-size:10px;color:var(--ink-3);font-weight:400}
 .row .num.em{color:var(--accent)}
 .row .num.fo{color:#5b8fb8}
@@ -499,6 +504,7 @@ def eq_row(who, items):
     if not items:
         return '<div class="eq"><span class="who">%s</span><span class="none">数据源无装备统计</span></div>' % who
     icons = "".join('<img src="%s" alt="%s" title="%s">' % (x["img"], x["name"], x["name"])
+                    if x.get("img") else '<span class="none">%s</span>' % x["name"]
                     for x in items)
     return '<div class="eq"><span class="who">%s</span><span class="its">%s</span></div>' % (who, icons)
 
@@ -526,12 +532,13 @@ def detail_card(c, idx):
          c["win"] * 100, c["tier"] or "--",
          c["useRate"] * 100, f"{c['useNum']:,}")
 
+    alternate_equips = []
     equips = '<div class="equips">'
     equips += eq_row("主C " + c["carry"], c["equipMain"])
     if c["assistName"]:
-        equips += eq_row("副C " + c["assistName"], c["equipAssist"])
+        alternate_equips.append(eq_row("副C " + c["assistName"], c["equipAssist"]))
     if c["secondName"]:
-        equips += eq_row("副C2 " + c["secondName"], c["equipSecond"])
+        alternate_equips.append(eq_row("副C2 " + c["secondName"], c["equipSecond"]))
     equips += "</div>"
     if c.get("equipFallback"):
         equips += ('<div style="font-size:12px;color:#b08d97;margin-top:6px;'
@@ -586,6 +593,8 @@ def detail_card(c, idx):
         augs = ('<div class="sec">推荐强化符文%s</div><div class="augs">%s</div>'
                 % (_note, ags))
 
+    extras = ('<div class="sec">副 C 装备</div><div class="equips">%s</div>'
+              % "".join(alternate_equips)) if alternate_equips else ""
     return (
         '<article class="card">'
         '<div class="chead"><div class="tier %s">%s</div>'
@@ -595,17 +604,18 @@ def detail_card(c, idx):
         '%s%s'
         '<div class="sec">成型站位 <em>%s</em></div>%s'
         '<div class="sec">核心装备</div>%s'
-        '%s%s%s'
+        '%s%s%s%s'
         '</article>'
     ) % (c["tier"], c["tier"] or "·", c["name"], c["tag"], c["finalLevel"], idx + 1,
          roster_html, chips(c["traits"]), stats,
-         "官方推荐站位" if not c.get("autoBoard") else "示意站位 · 按射程自动排布",
-         board_html(c["board"], main=c["carry"]), equips, vars_html, keys, augs)
+         ("示意站位 · 按射程自动排布" if c.get("autoBoard")
+          else c.get("boardSource", "腾讯数据站位")),
+         board_html(c["board"], main=c["carry"]), equips, keys, vars_html, augs, extras)
 
 
 def overview_table(comps, emph="avg", foreign=False):
     """一图流表格。foreign=True 时追加外服（tactics.tools Diamond+）对比列。"""
-    cols = "30px 44px 1fr 176px 78px 78px 78px 92px"
+    cols = "32px 44px minmax(140px, 1fr) 90px 68px 72px 72px 80px"
     if foreign:
         cols += " 96px 96px"
     has_codex = foreign and any("codex" in c for c in comps)
@@ -614,7 +624,7 @@ def overview_table(comps, emph="avg", foreign=False):
     head = ('<div class="row hd" style="grid-template-columns:%s">'
             '<div></div><div></div><div>阵容</div><div>羁绊</div>'
             '<div style="text-align:right">平均名次</div><div style="text-align:right">前四率</div>'
-            '<div style="text-align:right">登顶率</div><div style="text-align:right">登场率</div>'
+            '<div style="text-align:right">登顶率</div><div style="text-align:right">样本数</div>'
             '%s</div>'
             % (cols,
                '<div style="text-align:right">外服均名</div>'
@@ -641,20 +651,20 @@ def overview_table(comps, emph="avg", foreign=False):
         rows.append(
             '<div class="row" style="grid-template-columns:%s"><div class="rk%s">%d</div>'
             '<div class="cf"><img src="%s" alt=""></div>'
-            '<div><div class="nm">%s</div><div class="tg">%s　·　%d 级成型　·　评级 %s</div></div>'
+            '<div><div class="nm">%s</div><div class="tg">主 C %s　·　%d 级成型　·　评级 %s</div></div>'
             '<div class="trs">%s</div>'
             '<div class="num%s">%.2f</div>'
             '<div class="num%s">%.1f%%%s</div>'
             '<div class="num%s">%.1f%%%s</div>'
-            '<div class="num">%.1f%%<small>%s 局</small></div>%s</div>'
-            % (cols, " t1" if i == 0 else "", i + 1, c["carryImg"], c["name"], c["tag"],
+            '<div class="num">%s<small>登场 %.1f%%</small></div>%s</div>'
+            % (cols, " t1" if i == 0 else "", i + 1, c["carryImg"], c["name"], c["carry"],
                c["finalLevel"], c["tier"] or "--", trs,
                " em" if emph == "avg" else "", c["avg"],
                " em" if emph == "top4" else "", c["top4"] * 100,
                f'<small>下界 {c["_lb"]:.1%}</small>' if "_lb" in c and emph == "top4" else "",
                " em" if emph == "win" else "", c["win"] * 100,
                f'<small>下界 {c["_lb"]:.1%}</small>' if "_lb" in c and emph == "win" else "",
-               c["useRate"] * 100, f"{c['useNum']:,}", fo)
+               f"{c['useNum']:,}", c["useRate"] * 100, fo)
         )
     return '<div class="tbl">%s%s</div>' % (head, "".join(rows))
 

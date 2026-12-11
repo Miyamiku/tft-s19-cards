@@ -89,26 +89,28 @@ def build_comps(off_comps=None, rank_keys=None):
             units = []
             for u in lineup_units:
                 units.append({
-                    "name": u["name"],
+                    "name": (by_key.get(u.get("id")) or {}).get("displayName")
+                            or M.pending_name("棋子", u.get("id")),
                     "img": u.get("img") or (M.CHAMP + u.get("id", "")),
                     "cost": int(u.get("cost") or 1),
                     "range": int(u.get("range") or 1),
                     "star": 3 if int(u.get("star") or 0) >= 3 else 0,
                 })
+            official_names = {u["name"]: mapped["name"] for u, mapped in zip(lineup_units, units)}
+            carry = official_names.get(carry, units[0]["name"])
             board = M.auto_layout(units, carry)
             # 装备按单位聚合
             items = c.get("items") or []
             by_unit = {}
             for it in items:
-                by_unit.setdefault(it.get("unit"), []).append(it)
+                by_unit.setdefault(official_names.get(it.get("unit")), []).append(it)
             def eq(name):
                 lst = (by_unit.get(name) or [])[:3]
                 out = []
                 for x in lst:
                     e = eq_by_key.get(x.get("item_id")) or {}
-                    if e.get("imagePath"):
-                        out.append({"name": e.get("name") or x.get("item"),
-                                    "img": e["imagePath"]})
+                    out.append({"name": e.get("name") or M.pending_name("装备", x.get("item_id")),
+                                "img": e.get("imagePath")})
                 if out:
                     return out, False
                 # 兜底：同棋子跨阵容统计
@@ -120,12 +122,13 @@ def build_comps(off_comps=None, rank_keys=None):
             eq_map = {}
             fallback = False
             for u in lineup_units:
-                lst, fb = eq(u["name"])
-                eq_map[u["name"]] = lst
+                name = official_names[u["name"]]
+                lst, fb = eq(name)
+                eq_map[name] = lst
                 fallback = fallback or fb
             # traits chips（带 count）
             carries = c.get("carries") or []
-            assist_name = carries[1].get("name") if len(carries) > 1 else None
+            assist_name = official_names.get(carries[1].get("name")) if len(carries) > 1 else None
             # 羁绊人数按实际阵容统计（不用样本 count）
             name_trait = {}
             for tv in traits_map.values():
@@ -161,12 +164,12 @@ def build_comps(off_comps=None, rank_keys=None):
 
             comps.append({
                 "name": ((" / ".join(t["name"] for t in traits[:2]) + " · " + carry)
-                         if traits else short_name(c.get("name") or carry, carry)),
+                         if traits else carry),
                 "nameForeign": c.get("name") or carry,
                 "dataVersion": "外服 tactics.tools " + tactics_version(tt) +
                                (" · 国服参考 " + oc["dataVersion"] if oc else ""),
                 "carry": carry,
-                "carryImg": next((u["img"] for u in lineup_units if u["name"] == carry), units[0]["img"]),
+                "carryImg": next((u["img"] for u in units if u["name"] == carry), units[0]["img"]),
                 "tag": rank_name,
                 "tier": "",
                 "finalLevel": len(units),

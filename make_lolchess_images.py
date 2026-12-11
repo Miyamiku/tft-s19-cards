@@ -109,6 +109,7 @@ def build_comps():
             "traits": traits,
             "board": cells,
             "autoBoard": False,
+            "boardSource": "LoLCHESS 攻略站位",
             "variants": [],
             "equipMain": next((u["items"] for u in cells if u["name"] == carry), []),
             "equipAssist": assist[0]["items"] if assist else [],

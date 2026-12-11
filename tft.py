@@ -121,7 +121,7 @@ RANK_LABEL = {"master": "大师以上", "diamond": "钻石以上",
 RANK_KEY = {"master": 0, "diamond": 1, "emerald": 2, "platinum": 3}
 
 
-def _winrate_rank(rank_arg, min_n):
+def _winrate_rank(rank_arg, min_n, metric):
     """按外服 tactics.tools 指定段位单独出胜率榜。"""
     if rank_arg not in RANK_KEY:
         print("段位只支持：master / diamond / emerald / platinum")
@@ -134,27 +134,24 @@ def _winrate_rank(rank_arg, min_n):
         print(f"{RANK_LABEL[rank_arg]}没有样本 ≥ {min_n} 局的阵容，请调低 --min")
         return None
     for c in comps:
-        c["_lb"] = _wilson_lower(c["win"] * c["useNum"], c["useNum"])
-    # 排序：前四率40% + 吃鸡率40% + 出场率20%(榜内归一化) 综合评分
-    _maxpr = max((c["useRate"] for c in comps), default=0) or 1
-    for c in comps:
-        c["_score"] = 0.4 * c["top4"] + 0.4 * c["win"] + 0.2 * (c["useRate"] / _maxpr)
-    ranked = sorted(comps, key=lambda c: (-c["_score"], c["avg"]))
+        c["_lb"] = _wilson_lower(c[metric] * c["useNum"], c["useNum"])
+    ranked = sorted(comps, key=lambda c: (-c["_lb"], c["avg"], -c["useNum"], c["name"]))
     top = ranked[:20]
     for _c in top:
         _c["tier"] = ""
     tt = F.load_tt()
-    patch = tt.get("patch")
+    patch = tactics_version(tt)
+    title = "前四率榜" if metric == "top4" else "胜率榜"
     total = ((tt.get("ranks") or [{}])[rk].get("comps") or {}).get("total_games")
-    png = BASE / ("胜率榜_S19_%s.png" % rank_arg)
+    png = BASE / f"{title}_S19_{rank_arg}.png"
     M.render_overview(
         top, png,
-        "云顶之弈 S19 胜率榜 · %s" % RANK_LABEL[rank_arg],
-        '外服 <b>tactics.tools %s</b>（补丁 %d，样本 %s 局）　·　共 <b>%d</b> 套'
-        '<br>仅统计样本 ≥ <b>%d</b> 局的阵容，按综合评分从高到低排序；'
-        '站位为示意站位' % (F.RANK_NAMES[rk], patch or 0, f"{total:,}" if total else "?",
+        f"云顶之弈 S19 {title} · {RANK_LABEL[rank_arg]}",
+        '外服 <b>tactics.tools %s</b>（%s，样本 %s 局）　·　共 <b>%d</b> 套'
+        '<br>仅统计样本 ≥ <b>%d</b> 局的阵容，按 Wilson 95%% 置信下界排序；'
+        '站位为示意站位' % (F.RANK_NAMES[rk], patch, f"{total:,}" if total else "?",
                           len(top), min_n),
-        FOOT_FOREIGN, emph="win")
+        FOOT_FOREIGN, emph=metric)
     print("胜率榜(%s):" % RANK_LABEL[rank_arg], png)
     for i, c in enumerate(top[:8]):
         print("  %d. %-42s 登顶 %.1f%%  前四 %.1f%%  均名 %.2f  样本 %d"
@@ -165,12 +162,12 @@ def _winrate_rank(rank_arg, min_n):
 def cmd_winrate(args):
     rank_arg = _arg(args, "--rank", "", cast=str).lower()
     min_n = _arg(args, "--min", 20 if rank_arg else 50)
-    if rank_arg:
-        return _winrate_rank(rank_arg, min_n)
     metric = _arg(args, "--sort", "win", str)
     if metric not in {"win", "top4"} or min_n < 1:
         print("榜单支持 --sort win 或 --sort top4，--min 需为正整数")
         return False
+    if rank_arg:
+        return _winrate_rank(rank_arg, min_n, metric)
     top4_mode = metric == "top4"
     label = "前四率" if top4_mode else "登顶率"
     title = "前四率榜" if top4_mode else "胜率榜"

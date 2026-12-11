@@ -139,6 +139,6 @@ cards_info/                 本地棋子和装备效果图
 
 ## 版本说明
 
-程序版本见 `versions.py`。数据版本按快照分别读取。本次国服阵容详情为 19.1.6105414，外服 tactics.tools 为 19.1d（数据 ID 16243），LoLCHESS 为 19.1c，TFT Codex 为 19.1b。Data Dragon 的 16.24.1 是静态资源版本。之后刷新数据时，各来源可以独立变化。
+程序版本见 `versions.py`。数据版本按快照分别读取。运行 `python tft.py status` 查看本地快照中的国服数据版本、外服补丁及接口数据 ID。Data Dragon 单独显示静态资源版本。
 
 `examples/` 提供基于随附数据生成的示例图。Chrome 或 Edge 渲染时需要联网加载棋子和装备图标。
