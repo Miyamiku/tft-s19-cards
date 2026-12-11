@@ -3,27 +3,8 @@
   "patch": "19.1b",
   "bracket": "Diamond+",
   "period": "5 Dec to 11 Dec 2026",
-  "generated_at": "2026-12-11T01:18:10Z",
+  "generated_at": "2026-12-11T03:19:29Z",
   "comps": [
-    {
-      "tier": "S",
-      "units": [
-        "da-gnar19",
-        "da-olaf19",
-        "da-taric19",
-        "da-graves19",
-        "da-vayne19",
-        "da-yorick19",
-        "da-zac19",
-        "da-pyke19",
-        "da-twistedfate19"
-      ],
-      "carry_id": "da-vayne19",
-      "samples": 26070,
-      "avg": 4.22,
-      "top4_pct": 57.0,
-      "win_pct": null
-    },
     {
       "tier": "S",
       "units": [
@@ -38,9 +19,9 @@
         "da-smeech19"
       ],
       "carry_id": "da-kayle19",
-      "samples": 10330,
+      "samples": 10683,
       "avg": 4.13,
-      "top4_pct": 58.3,
+      "top4_pct": 58.2,
       "win_pct": null
     },
     {
@@ -56,9 +37,9 @@
         "da-vi19"
       ],
       "carry_id": "da-jax19",
-      "samples": 9966,
-      "avg": 4.14,
-      "top4_pct": 55.5,
+      "samples": 10327,
+      "avg": 4.15,
+      "top4_pct": 55.4,
       "win_pct": null
     },
     {
@@ -75,9 +56,9 @@
         "da-smeech19"
       ],
       "carry_id": "da-zeri19",
-      "samples": 9877,
-      "avg": 4.12,
-      "top4_pct": 54.2,
+      "samples": 10103,
+      "avg": 4.13,
+      "top4_pct": 54.1,
       "win_pct": null
     },
     {
@@ -93,10 +74,10 @@
         "da-pyke19"
       ],
       "carry_id": "da-aurora19",
-      "samples": 9079,
-      "avg": 4.17,
-      "top4_pct": 57.8,
-      "win_pct": 11.8
+      "samples": 9412,
+      "avg": 4.16,
+      "top4_pct": 57.9,
+      "win_pct": null
     },
     {
       "tier": "S",
@@ -112,9 +93,9 @@
         "da-rell19"
       ],
       "carry_id": "da-19-ahri",
-      "samples": 2630,
-      "avg": 3.71,
-      "top4_pct": 65.2,
+      "samples": 2687,
+      "avg": 3.72,
+      "top4_pct": 65.0,
       "win_pct": 21.6
     },
     {
@@ -131,10 +112,29 @@
         "da-missfortune19"
       ],
       "carry_id": "da-xayah19",
-      "samples": 2215,
-      "avg": 4.07,
-      "top4_pct": 56.4,
-      "win_pct": 19.8
+      "samples": 2285,
+      "avg": 4.06,
+      "top4_pct": 56.5,
+      "win_pct": 19.9
+    },
+    {
+      "tier": "A",
+      "units": [
+        "da-gnar19",
+        "da-olaf19",
+        "da-taric19",
+        "da-graves19",
+        "da-vayne19",
+        "da-yorick19",
+        "da-zac19",
+        "da-pyke19",
+        "da-twistedfate19"
+      ],
+      "carry_id": "da-vayne19",
+      "samples": 26699,
+      "avg": 4.22,
+      "top4_pct": 56.9,
+      "win_pct": 10.9
     },
     {
       "tier": "A",
@@ -150,7 +150,7 @@
         "da-smeech19"
       ],
       "carry_id": "da-jhin19",
-      "samples": 14665,
+      "samples": 15082,
       "avg": 4.33,
       "top4_pct": 52.4,
       "win_pct": 15.1
@@ -168,10 +168,10 @@
         "da-akalikda19"
       ],
       "carry_id": "da-seraphine19-indie",
-      "samples": 10579,
+      "samples": 10811,
       "avg": 4.35,
-      "top4_pct": 53.0,
-      "win_pct": 19.6
+      "top4_pct": 52.9,
+      "win_pct": 19.5
     },
     {
       "tier": "A",
@@ -187,9 +187,9 @@
         "da-smeech19"
       ],
       "carry_id": "da-jinx19",
-      "samples": 10377,
+      "samples": 10606,
       "avg": 4.42,
-      "top4_pct": 51.6,
+      "top4_pct": 51.8,
       "win_pct": 9.4
     },
     {
@@ -204,7 +204,7 @@
         "da-graves19"
       ],
       "carry_id": "da-qiyana19",
-      "samples": 10296,
+      "samples": 10559,
       "avg": 4.22,
       "top4_pct": 55.9,
       "win_pct": 12.8
@@ -222,9 +222,9 @@
         "da-garen19"
       ],
       "carry_id": "da-kobuko19",
-      "samples": 5361,
+      "samples": 5498,
       "avg": 4.38,
-      "top4_pct": 51.4,
+      "top4_pct": 51.6,
       "win_pct": 17.9
     },
     {
@@ -241,10 +241,10 @@
         "da-smeech19"
       ],
       "carry_id": "da-19-ahri",
-      "samples": 4680,
+      "samples": 4767,
       "avg": 4.35,
-      "top4_pct": 51.3,
-      "win_pct": 17.9
+      "top4_pct": 51.2,
+      "win_pct": 18.0
     },
     {
       "tier": "A",
@@ -259,10 +259,10 @@
         "da-yorick19"
       ],
       "carry_id": "da-ashe19",
-      "samples": 3293,
+      "samples": 3401,
       "avg": 4.27,
       "top4_pct": 55.8,
-      "win_pct": 8.0
+      "win_pct": 8.1
     },
     {
       "tier": "A",
@@ -276,9 +276,9 @@
         "da-yone19"
       ],
       "carry_id": "da-amumu19",
-      "samples": 2756,
-      "avg": 4.31,
-      "top4_pct": 53.3,
+      "samples": 2831,
+      "avg": 4.3,
+      "top4_pct": 53.5,
       "win_pct": 12.5
     },
     {
@@ -295,9 +295,9 @@
         "da-smeech19"
       ],
       "carry_id": "da-vayne19",
-      "samples": 1703,
-      "avg": 4.32,
-      "top4_pct": 51.4,
+      "samples": 1733,
+      "avg": 4.31,
+      "top4_pct": 51.6,
       "win_pct": 17.8
     },
     {
@@ -313,7 +313,7 @@
         "da-yone19"
       ],
       "carry_id": "da-19-ahri",
-      "samples": 19195,
+      "samples": 19611,
       "avg": 4.51,
       "top4_pct": 49.9,
       "win_pct": 11.1
@@ -332,9 +332,9 @@
         "da-zoe19"
       ],
       "carry_id": "da-zac19",
-      "samples": 4478,
-      "avg": 4.59,
-      "top4_pct": 49.5,
+      "samples": 4561,
+      "avg": 4.58,
+      "top4_pct": 49.7,
       "win_pct": 8.6
     },
     {
@@ -351,10 +351,10 @@
         "da-vi19"
       ],
       "carry_id": "da-jinx19",
-      "samples": 3890,
+      "samples": 3988,
       "avg": 4.56,
-      "top4_pct": 47.1,
-      "win_pct": 12.6
+      "top4_pct": 47.2,
+      "win_pct": 12.7
     },
     {
       "tier": "B",
@@ -370,9 +370,9 @@
         "da-swain19"
       ],
       "carry_id": "da-kayle19",
-      "samples": 3265,
+      "samples": 3357,
       "avg": 4.47,
-      "top4_pct": 50.2,
+      "top4_pct": 50.1,
       "win_pct": 11.5
     },
     {
@@ -387,10 +387,10 @@
         "da-alune19"
       ],
       "carry_id": "da-malzahar19",
-      "samples": 2468,
-      "avg": 4.48,
-      "top4_pct": 49.5,
-      "win_pct": 14.5
+      "samples": 2537,
+      "avg": 4.49,
+      "top4_pct": 49.6,
+      "win_pct": 14.3
     },
     {
       "tier": "C",
@@ -405,10 +405,10 @@
         "da-aphelios19"
       ],
       "carry_id": "da-aphelios19",
-      "samples": 2167,
+      "samples": 2232,
       "avg": 4.8,
-      "top4_pct": 43.9,
-      "win_pct": 7.8
+      "top4_pct": 43.8,
+      "win_pct": 8.0
     }
   ]
 }

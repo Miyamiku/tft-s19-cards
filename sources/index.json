@@ -10,14 +10,14 @@
   ],
   "comps": {
    "Master+": 8,
-   "Diamond+": 20,
-   "Emerald+": 21,
+   "Diamond+": 19,
+   "Emerald+": 19,
    "Platinum+": 20
   }
  },
  "lolchess_gg": {
   "file": "lolchess_gg.json",
-  "version": "v19.1c (시즌 19)",
+  "version": "v19.1c",
   "decks": 41
  },
  "ddragon": {
@@ -30,16 +30,16 @@
  },
  "qq_official": {
   "file": "qq_official_extra.json",
-  "version": "19.1.6105414",
-  "date": "2026-12-10",
+  "version": "19.1.6110175",
+  "date": "2026-12-11",
   "heroes": 94,
   "equips": 100,
   "traits": 100,
   "daily_lineups": 60,
   "by_tier": {
-   "钻石以上": 19,
-   "全部段位": 646
+   "钻石以上": 17,
+   "全部段位": 562
   }
  },
- "generated_at": "2026-12-10 13:04:29"
+ "generated_at": "2026-12-11 12:01:19"
 }

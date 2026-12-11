@@ -1,4 +1,4 @@
-# 云顶之弈 S19 多源数据对比报告 · v2026.12.11.1
+# 云顶之弈 S19 多源数据对比报告
 
 原多源快照时间：2026-12-10 13:04:29。TFT Codex 的统计窗口在表中单列。
 
@@ -6,7 +6,7 @@
 
 | 源 | 性质 | 版本 | 覆盖 | 文件 |
 | --- | --- | --- | --- | --- |
-| tactics.tools API | 外服对局统计 | 19.1d（数据 ID 16243） | Master+ 2,518 局、Diamond+ 22,868 局、Emerald+ 93,606 局、Platinum+ 354,291 局 | `tactics_tools.json` |
+| tactics.tools API | 外服对局统计 | patch 16243 | Master+ 2,518 局、Diamond+ 22,868 局、Emerald+ 93,606 局、Platinum+ 354,291 局 | `tactics_tools.json` |
 | lolchess.gg | 外服阵容 tier 榜（含站位/装备/强化符文） | v19.1c | 41 套 | `lolchess_gg.json` |
 | TFT Codex | 外服钻石及以上七日分级榜 | 19.1b | 5 Dec to 11 Dec 2026，22 套 | `tft_codex.json` |
 | 腾讯官方主题站 | 国服排位统计 | 19.1.6105414（2026-12-10） | 棋子 94 / 装备 100 / 羁绊 100；当日阵容榜 60 套，钻石以上 19 套、全部段位 646 套 | `qq_official_extra.json` |
@@ -14,7 +14,7 @@
 
 ## 二、tactics.tools 阵容榜（外服）
 
-当前 19.1d（数据 ID 16243），上一补丁数据 ID 16242。已过滤样本过小的阵容（阈值见 JSON 的 `min_count`）。
+当前补丁 16243，上一补丁 16242。已过滤样本过小的阵容（阈值见 JSON 的 `min_count`）。
 
 ### Master+（样本 2,518 局，8 套）
 
@@ -294,6 +294,8 @@
 
 - 所有源都不需要 API key，直接 `python fetch_multi_sources.py` 即可刷新。
 - tactics.tools 的段位 key：0=Master+、1=Diamond+、2=Emerald+、3=Platinum+。
+- 官方接口 `tft_augment_rank`（海克斯榜）返回 `not in white list`，需要登录态，本次未接入。
 - Data Dragon 的 `tft-augment.json` 偶发 403，脚本会自动跳过。
 - 外服与国服是不同服务器、不同版本节奏，数值只做趋势参考，不能直接横比。
 - 官方装备榜/羁绊榜的 `avg_rank` 与前四率口径不完全自洽（例如窃贼手套前四率会超过 100%），已做 100% 截断，解读时以前四率+评级为主。
+- 官方 `tft_lineup_group_list` 的 `time_type=v` 返回的是旧赛季 ID 空间，无法映射到 S19，已弃用。

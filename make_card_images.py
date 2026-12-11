@@ -363,10 +363,13 @@ body{background:var(--bg);color:var(--ink);
 .ttl{flex:1;min-width:0}
 .ttl .nm{font-size:17px;font-weight:680;line-height:1.35}
 .ttl .mt{color:var(--ink-3);font-size:12px;margin-top:3px}
-.roster{flex:none;display:flex;flex-wrap:nowrap;gap:4px;justify-content:flex-end}
-.roster .u{width:40px;height:40px;border-radius:10px;overflow:hidden;border:2px solid transparent;background:#f7dfe4}
-.roster .u.main{border-color:var(--accent)}
-.roster .u img{width:100%;height:100%;object-fit:cover;display:block}
+.roster{flex:none;display:flex;flex-wrap:nowrap;gap:4px;justify-content:flex-end;align-items:flex-start}
+.roster .u{width:40px;flex:none;display:flex;flex-direction:column;gap:2px}
+.roster .u .im{width:40px;height:40px;border-radius:10px;overflow:hidden;border:2px solid transparent;background:#f7dfe4;display:block}
+.roster .u.main .im{border-color:var(--accent)}
+.roster .u .im img{width:100%;height:100%;object-fit:cover;display:block}
+.roster .u .nm{font-size:9px;color:var(--ink-2);text-align:center;line-height:1.2;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .traits{display:flex;flex-wrap:wrap;gap:6px}
 .tr{display:inline-flex;align-items:center;gap:5px;padding:3px 10px 3px 5px;
   border:1px solid var(--line);border-radius:999px;background:#fdeef1;font-size:12px}
@@ -502,8 +505,9 @@ def eq_row(who, items):
 
 def detail_card(c, idx):
     roster_html = "".join(
-        '<span class="u%s"><img src="%s" alt="%s"></span>'
-        % (" main" if u["name"] == c["carry"] else "", u["img"], u["name"])
+        '<div class="u%s"><span class="im"><img src="%s" alt="%s"></span>'
+        '<div class="nm">%s</div></div>'
+        % (" main" if u["name"] == c["carry"] else "", u["img"], u["name"], u["name"])
         for u in c["board"])
     dcls = "up" if c["delta"] < 0 else "dn"
     stats = (
@@ -733,10 +737,26 @@ def render_detail(c, idx, out, foot, width=840):
     return render_png(page(body, width), out, width, 2600)
 
 
+def archive_old_cards():
+    """重出前把上一次的旧卡挪到 cards/_legacy/，避免新旧文件混在一起发错图。"""
+    import shutil, time
+    bak = OUT / "_legacy"
+    bak.mkdir(exist_ok=True)
+    today = time.mktime(time.strptime(time.strftime("%Y-%m-%d"), "%Y-%m-%d"))
+    n = 0
+    for p in OUT.glob("*.png"):
+        if p.stat().st_mtime < today:
+            shutil.move(str(p), str(bak / p.name))
+            n += 1
+    if n:
+        print("旧卡归档:", n, "张 ->", bak)
+
+
 def main():
     comps, raw = prepare()
     print("可用阵容:", len(comps))
     OUT.mkdir(parents=True, exist_ok=True)
+    archive_old_cards()
 
     date = f'{raw.get("version") or "版本未知"} · {raw.get("date", "")}'
     foot = ("数据来源：腾讯官方云顶之弈主题站阵容榜（国服）· 样本日期 %s。"
