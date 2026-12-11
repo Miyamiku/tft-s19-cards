@@ -29,3 +29,8 @@ s19_teamplanner.json
 daily_fetch.log
 
 !examples/*.png
+
+# 可由脚本重新生成的报告
+/s19_meta_report.md
+/sources/foreign_merged.md
+/sources/multi_source_report.md

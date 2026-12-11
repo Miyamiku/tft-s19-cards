@@ -122,7 +122,7 @@ fetch_tft_meta.py           抓官方阵容榜 + tactics.tools 页面
 fetch_detail.py             抓官方详情（动态版本号 + 数据校验）
 fetch_multi_sources.py      抓 tactics.tools API / lolchess.gg / Data Dragon
 make_multi_report.py        生成跨源对比报告
-sources/                    随附数据快照和跨来源报告
+sources/                    随附多来源数据快照
 examples/                   随仓库发布的示例图
 cards/                      本地详细阵容图，旧图归档到 cards/_legacy/
 cards_foreign/              本地外服阵容图
@@ -130,6 +130,12 @@ cards_info/                 本地棋子和装备效果图
 ```
 
 运行 python -m unittest 执行榜单与名称映射相关测试。
+
+## 生成报告
+
+- python fetch_tft_meta.py 抓取数据并生成 s19_meta_report.md。
+- python make_multi_report.py 生成 sources/multi_source_report.md。
+- python merge_foreign_rank.py 生成 sources/foreign_merged.md。
 
 ## 版本说明
 
