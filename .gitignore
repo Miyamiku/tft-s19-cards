@@ -20,7 +20,10 @@ s19_teamplanner.json
 
 # 生成的图片产物
 *.png
-cards/
+/cards/
+/cards_foreign/
+/cards_info/
+/cards_lolchess/
 
 # fetch log
 daily_fetch.log

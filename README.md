@@ -15,6 +15,7 @@ python tft.py status
 ```bash
 python tft.py winrate          # 胜率榜一图流
 python tft.py winrate --min 200 --sort top4  # 前四率榜，至少 200 个样本
+python tft.py winrate --rank diamond --min 50  # 外服钻石及以上登顶率榜
 python tft.py codex            # 查看外服钻石及以上七日榜，棋子使用国服名称
 python fetch_codex.py          # 单独刷新 TFT Codex
 python tft.py hot --n 12       # 热门阵容一图流（12 套）
@@ -56,7 +57,9 @@ python daily_fetch.py                # 前台常驻模式（无计划任务权�
 | 指令 | 产出 | 说明 |
 |---|---|---|
 | `winrate` | `胜率榜_S19.png` | 按登顶率排序，带外服对比列 |
-| `hot` | 单页为 `热门阵容图_S19.png`，多页带 `_p1`、`_p2` 等后缀 | 默认每页 6 套，使用 `--per` 调整 |
+| winrate --sort top4 | 前四率榜_S19.png | 按前四率的 Wilson 下界排序 |
+| winrate --rank diamond | 胜率榜_S19_diamond.png | 可选 master、diamond、emerald、platinum |
+| hot | 单页为 `热门阵容图_S19.png`，多页带 `_p1`、`_p2` 等后缀 | 默认每页 6 套，使用 `--per` 调整 |
 | `detail` | `cards/NN_阵容名.png` | 单套详细图，含过渡变阵 |
 | `random` | `cards/NN_阵容名.png` | 从登场率前 12 里随机 |
 
@@ -68,6 +71,7 @@ python daily_fetch.py                # 前台常驻模式（无计划任务权�
 | 腾讯官方扩展维度 | 棋子榜/装备榜/羁绊榜/双装备/三装备/对局概览 | `sources/qq_official_extra.json` |
 | tactics.tools API | 外服 Master+/Diamond+/Emerald+/Platinum+ 四档 | `sources/tactics_tools.json` |
 | lolchess.gg | 官方缺详情时的星级/出装/符文兜底 | `sources/lolchess_gg.json` |
+| TFT Codex | 外服钻石及以上七日阵容榜 | sources/tft_codex.json |
 | Riot Data Dragon | 棋子/装备/羁绊静态数据 | `sources/ddragon_static.json` |
 
 ## 关键口径
@@ -118,9 +122,14 @@ fetch_tft_meta.py           抓官方阵容榜 + tactics.tools 页面
 fetch_detail.py             抓官方详情（动态版本号 + 数据校验）
 fetch_multi_sources.py      抓 tactics.tools API / lolchess.gg / Data Dragon
 make_multi_report.py        生成跨源对比报告
-sources/                    多源 JSON 与报告
-cards/                      单张详细阵容图
+sources/                    随附数据快照和跨来源报告
+examples/                   随仓库发布的示例图
+cards/                      本地详细阵容图，旧图归档到 cards/_legacy/
+cards_foreign/              本地外服阵容图
+cards_info/                 本地棋子和装备效果图
 ```
+
+运行 python -m unittest 执行榜单与名称映射相关测试。
 
 ## 版本说明
 
