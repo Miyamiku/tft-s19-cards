@@ -1,0 +1,4415 @@
+{
+  "source": "tactics.tools",
+  "source_url": "https://tactics.tools/team-compositions/all",
+  "patch": "19.1d",
+  "rank_group": 3,
+  "sample_size": 583577,
+  "comps": [
+    {
+      "rank": 1,
+      "name": "贾克斯 / 萨勒芬妮",
+      "team_planner_code": "0240f41340744a4273f44113ed412438TFTSet19",
+      "games": 23628,
+      "play_rate": 0.04048823034492449,
+      "avg_place": 4.158155977735483,
+      "top4_rate": 0.5500253936008126,
+      "win_rate": 0.20886236668359573,
+      "carries": [
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "carry_score": 2.977223892086901
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "萨勒芬妮",
+          "carry_score": 2.750835820249026
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "carry_score": 2.561999962271752
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "carry_score": 0.7572798774303977
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "carry_score": 0.5594581959454896
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 3,
+          "count": 22444,
+          "avg_place": 4.005051957137807
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "star": 3,
+          "count": 20492,
+          "avg_place": 3.881276808985223
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "萨勒芬妮",
+          "star": 3,
+          "count": 20170,
+          "avg_place": 3.85332159611937
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 2,
+          "count": 18894,
+          "avg_place": 3.8945056078108022
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉娅",
+          "star": 3,
+          "count": 13061,
+          "avg_place": 3.7523833378058766
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "star": 3,
+          "count": 12966,
+          "avg_place": 3.875204285038748
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "蕾欧娜",
+          "star": 1,
+          "count": 10163,
+          "avg_place": 4.636929321976579
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉娅",
+          "star": 2,
+          "count": 9139,
+          "avg_place": 4.670607400012309
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 1,
+          "count": 8093,
+          "avg_place": 2.884687748551603
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "蕾欧娜",
+          "star": 2,
+          "count": 8075,
+          "avg_place": 2.3603960487580613
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "star": 2,
+          "count": 7526,
+          "avg_place": 4.551974134311935
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "萨勒芬妮",
+          "star": 2,
+          "count": 3113,
+          "avg_place": 6.108107473162597
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 1,
+          "count": 3062,
+          "avg_place": 2.469745951122144
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "star": 2,
+          "count": 3048,
+          "avg_place": 6.0183089105838645
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 2,
+          "count": 2887,
+          "avg_place": 1.562165632267473
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 1,
+          "count": 2525,
+          "avg_place": 5.793472386133295
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 1,
+          "count": 1406,
+          "avg_place": 4.203032201155098
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 1,
+          "count": 1272,
+          "avg_place": 2.607124696939907
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 2,
+          "count": 1234,
+          "avg_place": 1.5182140175698589
+        },
+        {
+          "id": "DA_Tibbers19",
+          "name": "提伯斯",
+          "star": 2,
+          "count": 1230,
+          "avg_place": 3.83397086830928
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 2,
+          "count": 1170,
+          "avg_place": 7.195772908164606
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 3,
+          "count": 936,
+          "avg_place": 2.684236622895492
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 1,
+          "count": 923,
+          "avg_place": 2.820796096418556
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 1,
+          "count": 618,
+          "avg_place": 3.2729931438084487
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 1,
+          "count": 596,
+          "avg_place": 3.6150571150559374
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "star": 1,
+          "count": 580,
+          "avg_place": 5.008313043517781
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 2,
+          "count": 579,
+          "avg_place": 3.169044393421267
+        },
+        {
+          "id": "DA_Ziggs19",
+          "name": "吉格斯",
+          "star": 1,
+          "count": 514,
+          "avg_place": 4.796621579853755
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 1,
+          "count": 498,
+          "avg_place": 3.7646359139522345
+        },
+        {
+          "id": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "star": 3,
+          "count": 454,
+          "avg_place": 4.661441681108104
+        },
+        {
+          "id": "DA_Yunara19",
+          "name": "芸阿娜",
+          "star": 1,
+          "count": 430,
+          "avg_place": 4.573731459833184
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 2,
+          "count": 425,
+          "avg_place": 1.576230064409891
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉娅",
+          "star": 1,
+          "count": 349,
+          "avg_place": 4.893931397723137
+        },
+        {
+          "id": "DA_Tibbers19",
+          "name": "提伯斯",
+          "star": 1,
+          "count": 339,
+          "avg_place": 5.257186490369917
+        },
+        {
+          "id": "DA_Vladimir19",
+          "name": "弗拉基米尔",
+          "star": 1,
+          "count": 294,
+          "avg_place": 2.438877835031831
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 2,
+          "count": 255,
+          "avg_place": 1.7132248099185643
+        },
+        {
+          "id": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "star": 1,
+          "count": 245,
+          "avg_place": 4.85479145097923
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 2,
+          "count": 226,
+          "avg_place": 2.3626844279062937
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 2,
+          "count": 220,
+          "avg_place": 2.1913968699892687
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 1,
+          "count": 197,
+          "avg_place": 3.175929280846757
+        },
+        {
+          "id": "DA_Ziggs19",
+          "name": "吉格斯",
+          "star": 2,
+          "count": 185,
+          "avg_place": 3.7574802857501624
+        },
+        {
+          "id": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "star": 2,
+          "count": 169,
+          "avg_place": 5.212631569553794
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 2,
+          "count": 147,
+          "avg_place": 1.8001281589547011
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 1,
+          "count": 133,
+          "avg_place": 4.704578626615825
+        },
+        {
+          "id": "DA_Yunara19",
+          "name": "芸阿娜",
+          "star": 2,
+          "count": 123,
+          "avg_place": 5.066701330581838
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 1,
+          "count": 116,
+          "avg_place": 3.9835913508758583
+        },
+        {
+          "id": "DA_Vladimir19",
+          "name": "弗拉基米尔",
+          "star": 2,
+          "count": 110,
+          "avg_place": 1.6759938772443153
+        },
+        {
+          "id": "DA_Tibbers19",
+          "name": "提伯斯",
+          "star": 3,
+          "count": 105,
+          "avg_place": 3.1724615993819345
+        },
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿狸",
+          "star": 1,
+          "count": 99,
+          "avg_place": 4.211681120645364
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 2,
+          "count": 86,
+          "avg_place": 6.150258841257644
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 1,
+          "count": 84,
+          "avg_place": 4.7688515494742605
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 2,
+          "count": 80,
+          "avg_place": 2.4615233339364377
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "star": 1,
+          "count": 76,
+          "avg_place": 6.245955275220064
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 1,
+          "count": 74,
+          "avg_place": 4.035754247270296
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 1,
+          "count": 74,
+          "avg_place": 3.8865430933768215
+        },
+        {
+          "id": "DA_Jhin19",
+          "name": "烬",
+          "star": 1,
+          "count": 73,
+          "avg_place": 4.06795690889034
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 1,
+          "count": 69,
+          "avg_place": 5.103349526388053
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 2,
+          "count": 64,
+          "avg_place": 1.5066901036269775
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 2,
+          "count": 51,
+          "avg_place": 2.79170815620107
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 4,
+          "count": 50,
+          "avg_place": 1.3880573207321052
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "瑟提",
+          "star": 1,
+          "count": 49,
+          "avg_place": 5.0677920679690285
+        },
+        {
+          "id": "DA_Katarina19",
+          "name": "卡特琳娜",
+          "star": 1,
+          "count": 44,
+          "avg_place": 4.146235444193199
+        },
+        {
+          "id": "DA_Neeko19",
+          "name": "妮蔻",
+          "star": 1,
+          "count": 41,
+          "avg_place": 4.776371890253138
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 1,
+          "count": 37,
+          "avg_place": 1.9188562991429916
+        },
+        {
+          "id": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "star": 1,
+          "count": 35,
+          "avg_place": 5.088231980808465
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 2,
+          "count": 35,
+          "avg_place": 3.2298421600259486
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 1,
+          "count": 35,
+          "avg_place": 3.3046062077503597
+        },
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿狸",
+          "star": 2,
+          "count": 34,
+          "avg_place": 2.7803471990628337
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里奥",
+          "star": 1,
+          "count": 34,
+          "avg_place": 4.101683746875715
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿木木",
+          "star": 1,
+          "count": 32,
+          "avg_place": 6.040388876283713
+        },
+        {
+          "id": "DA_KaiSa19",
+          "name": "卡莎",
+          "star": 1,
+          "count": 32,
+          "avg_place": 4.44490482354183
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 1,
+          "count": 31,
+          "avg_place": 5.034372524314926
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 1,
+          "count": 29,
+          "avg_place": 1.6699469245078442
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 1,
+          "count": 28,
+          "avg_place": 3.4616350728557905
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "永恩",
+          "star": 1,
+          "count": 28,
+          "avg_place": 3.9872865270150166
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 2,
+          "count": 27,
+          "avg_place": 1.6167001634668223
+        },
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "star": 1,
+          "count": 25,
+          "avg_place": 4.821425191896967
+        },
+        {
+          "id": "DA_Kayn19",
+          "name": "凯隐",
+          "star": 1,
+          "count": 24,
+          "avg_place": 5.928138222368724
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 1,
+          "count": 22,
+          "avg_place": 4.981356311529989
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 2,
+          "count": 22,
+          "avg_place": 2.0028787823719565
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "star": 4,
+          "count": 22,
+          "avg_place": 2.0917904139730368
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "萨勒芬妮",
+          "star": 1,
+          "count": 21,
+          "avg_place": 7.2924759557784995
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 1,
+          "count": 21,
+          "avg_place": 7.117668566867387
+        },
+        {
+          "id": "DA_Alune19",
+          "name": "拉露恩",
+          "star": 1,
+          "count": 19,
+          "avg_place": 2.469670587959571
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "卢锡安",
+          "star": 1,
+          "count": 18,
+          "avg_place": 3.528829525301581
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 2,
+          "count": 18,
+          "avg_place": 3.1447915083101026
+        },
+        {
+          "id": "DA_Jhin19",
+          "name": "烬",
+          "star": 2,
+          "count": 18,
+          "avg_place": 3.0541379211548376
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 1,
+          "count": 18,
+          "avg_place": 3.5938953440115844
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 2,
+          "count": 16,
+          "avg_place": 1.3175405249944678
+        },
+        {
+          "id": "DA_Yunara19",
+          "name": "芸阿娜",
+          "star": 3,
+          "count": 16,
+          "avg_place": 4.365598045817987
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 3,
+          "count": 15,
+          "avg_place": 3.343212855371219
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "star": 1,
+          "count": 15,
+          "avg_place": 4.460324395862067
+        },
+        {
+          "id": "DA_Alune19",
+          "name": "拉露恩",
+          "star": 2,
+          "count": 14,
+          "avg_place": 1.5002286895950931
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 2,
+          "count": 13,
+          "avg_place": 2.5000733828516895
+        },
+        {
+          "id": "DA_Kayle19",
+          "name": "凯尔",
+          "star": 1,
+          "count": 12,
+          "avg_place": 2.313268391902425
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯维因",
+          "star": 1,
+          "count": 12,
+          "avg_place": 5.773626271859525
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "star": 4,
+          "count": 11,
+          "avg_place": 3.1510905478410707
+        },
+        {
+          "id": "DA_Viego19",
+          "name": "佛耶戈",
+          "star": 1,
+          "count": 11,
+          "avg_place": 4.648153540014509
+        },
+        {
+          "id": "DA_Elise19",
+          "name": "伊莉丝",
+          "star": 1,
+          "count": 10,
+          "avg_place": 4.468049409525369
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "star": 1,
+          "count": 10,
+          "avg_place": 6.036808774083296
+        }
+      ],
+      "traits": [
+        {
+          "id": "DA_Heartsteel19",
+          "name": "心之钢",
+          "amount": 1,
+          "count": 22232,
+          "avg_place": 4.051864219779421
+        },
+        {
+          "id": "DA_Bodyguard19",
+          "name": "护卫",
+          "amount": 3,
+          "count": 19012,
+          "avg_place": 3.5424627917225786
+        },
+        {
+          "id": "DA_Seraphine19_SuperstarTrait",
+          "name": "超级巨星",
+          "amount": 1,
+          "count": 17663,
+          "avg_place": 3.4827418891981496
+        },
+        {
+          "id": "DA_KDA19",
+          "name": "K/DA",
+          "amount": 1,
+          "count": 14973,
+          "avg_place": 4.456115431028862
+        },
+        {
+          "id": "DA_EDM19",
+          "name": "电子舞曲",
+          "amount": 1,
+          "count": 10943,
+          "avg_place": 2.538065029691117
+        },
+        {
+          "id": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "amount": 1,
+          "count": 7552,
+          "avg_place": 3.1350895272829447
+        },
+        {
+          "id": "DA_Seraphine19_RisingStarTrait",
+          "name": "明日新星",
+          "amount": 1,
+          "count": 5353,
+          "avg_place": 6.224449200820549
+        },
+        {
+          "id": "DA_KDA19",
+          "name": "K/DA",
+          "amount": 2,
+          "count": 4932,
+          "avg_place": 2.1748257347425803
+        },
+        {
+          "id": "DA_Bodyguard19",
+          "name": "护卫",
+          "amount": 2,
+          "count": 4607,
+          "avg_place": 6.698370878821684
+        },
+        {
+          "id": "DA_Zeri19_UniqueTrait",
+          "name": "哥特",
+          "amount": 1,
+          "count": 4287,
+          "avg_place": 2.1961769363637504
+        },
+        {
+          "id": "DA_RnB19",
+          "name": "R&B",
+          "amount": 1,
+          "count": 1916,
+          "avg_place": 2.7490753284432836
+        },
+        {
+          "id": "DA_Manager19",
+          "name": "经纪人",
+          "amount": 1,
+          "count": 1724,
+          "avg_place": 2.371642072983887
+        },
+        {
+          "id": "DA_DrMundo19_UniqueTrait",
+          "name": "唱片大亨",
+          "amount": 1,
+          "count": 1694,
+          "avg_place": 2.3493827795009823
+        },
+        {
+          "id": "DA_Virtuosos19",
+          "name": "古典乐",
+          "amount": 1,
+          "count": 1667,
+          "avg_place": 3.885817034417274
+        },
+        {
+          "id": "DA_Rell19_UniqueTrait",
+          "name": "节奏大师",
+          "amount": 1,
+          "count": 1177,
+          "avg_place": 2.5808123998496457
+        },
+        {
+          "id": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "amount": 2,
+          "count": 721,
+          "avg_place": 2.8940689129533306
+        },
+        {
+          "id": "DA_TwistedFate19_UniqueTrait",
+          "name": "探戈",
+          "amount": 1,
+          "count": 645,
+          "avg_place": 3.317758254342667
+        },
+        {
+          "id": "DA_Juggernaut19",
+          "name": "主宰",
+          "amount": 1,
+          "count": 350,
+          "avg_place": 2.4360822897341445
+        },
+        {
+          "id": "DA_Nunu19_UniqueTrait",
+          "name": "迪斯科",
+          "amount": 1,
+          "count": 261,
+          "avg_place": 2.765932504470025
+        },
+        {
+          "id": "DA_KDA19",
+          "name": "K/DA",
+          "amount": 3,
+          "count": 229,
+          "avg_place": 2.888689156723647
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "艾希 / 安妮",
+      "team_planner_code": "024304443f03f241642e4393e943f442TFTSet19",
+      "games": 11177,
+      "play_rate": 0.019152571126003937,
+      "avg_place": 4.2199225121933,
+      "top4_rate": 0.5708150666547374,
+      "win_rate": 0.08347499328979154,
+      "carries": [
+        {
+          "id": "DA_Ashe19",
+          "name": "艾希",
+          "carry_score": 2.9548263645648665
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "carry_score": 2.9110458967983996
+        },
+        {
+          "id": "DA_Lulu19",
+          "name": "璐璐",
+          "carry_score": 2.621363535007507
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "carry_score": 0.9103028255662492
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "扎克",
+          "carry_score": 0.6239497553149824
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Ashe19",
+          "name": "艾希",
+          "star": 3,
+          "count": 10538,
+          "avg_place": 4.059178272377489
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 3,
+          "count": 9853,
+          "avg_place": 3.960955161390801
+        },
+        {
+          "id": "DA_Lulu19",
+          "name": "璐璐",
+          "star": 3,
+          "count": 9095,
+          "avg_place": 3.960483586957469
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 2,
+          "count": 8711,
+          "avg_place": 4.0813003276455815
+        },
+        {
+          "id": "DA_Ziggs19",
+          "name": "吉格斯",
+          "star": 2,
+          "count": 6451,
+          "avg_place": 4.3411178605587235
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "star": 3,
+          "count": 5499,
+          "avg_place": 3.89357813434573
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "star": 2,
+          "count": 5362,
+          "avg_place": 4.535909165989141
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "扎克",
+          "star": 1,
+          "count": 4611,
+          "avg_place": 3.8484721838461993
+        },
+        {
+          "id": "DA_Ziggs19",
+          "name": "吉格斯",
+          "star": 3,
+          "count": 4427,
+          "avg_place": 3.9978490498132366
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "扎克",
+          "star": 2,
+          "count": 2285,
+          "avg_place": 2.62016030614022
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 1,
+          "count": 2090,
+          "avg_place": 3.4845028119483628
+        },
+        {
+          "id": "DA_Lulu19",
+          "name": "璐璐",
+          "star": 2,
+          "count": 2020,
+          "avg_place": 5.338299945743501
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 1,
+          "count": 1418,
+          "avg_place": 4.988838470219927
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 2,
+          "count": 1312,
+          "avg_place": 6.192341877096305
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 2,
+          "count": 1310,
+          "avg_place": 2.7227197269955137
+        },
+        {
+          "id": "DA_Taliyah19",
+          "name": "塔莉垭",
+          "star": 1,
+          "count": 747,
+          "avg_place": 2.416802412141113
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 1,
+          "count": 666,
+          "avg_place": 2.8722531526864077
+        },
+        {
+          "id": "DA_Ashe19",
+          "name": "艾希",
+          "star": 2,
+          "count": 640,
+          "avg_place": 6.856616389726637
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 1,
+          "count": 626,
+          "avg_place": 3.637040479405756
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 1,
+          "count": 506,
+          "avg_place": 3.896792829135313
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 1,
+          "count": 398,
+          "avg_place": 2.9971823238794935
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 2,
+          "count": 315,
+          "avg_place": 2.921145702521138
+        },
+        {
+          "id": "DA_Renekton19",
+          "name": "雷克顿",
+          "star": 1,
+          "count": 298,
+          "avg_place": 3.930346044374551
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 1,
+          "count": 280,
+          "avg_place": 3.83626540208995
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 2,
+          "count": 267,
+          "avg_place": 3.129743978489355
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 1,
+          "count": 252,
+          "avg_place": 3.0389998981773405
+        },
+        {
+          "id": "DA_Taliyah19",
+          "name": "塔莉垭",
+          "star": 2,
+          "count": 236,
+          "avg_place": 1.996275303931888
+        },
+        {
+          "id": "DA_Viego19",
+          "name": "佛耶戈",
+          "star": 1,
+          "count": 230,
+          "avg_place": 4.3544525535853635
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 1,
+          "count": 227,
+          "avg_place": 4.3156364355875665
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 3,
+          "count": 225,
+          "avg_place": 3.574620484263706
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 1,
+          "count": 208,
+          "avg_place": 4.367598781829325
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 1,
+          "count": 203,
+          "avg_place": 3.357057202624194
+        },
+        {
+          "id": "DA_Ziggs19",
+          "name": "吉格斯",
+          "star": 1,
+          "count": 196,
+          "avg_place": 5.164570981241158
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 1,
+          "count": 191,
+          "avg_place": 3.5689460436238285
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 1,
+          "count": 190,
+          "avg_place": 4.277447881990334
+        },
+        {
+          "id": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "star": 1,
+          "count": 189,
+          "avg_place": 4.845682080105647
+        },
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿狸",
+          "star": 1,
+          "count": 157,
+          "avg_place": 3.461420890136718
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 2,
+          "count": 149,
+          "avg_place": 2.037294535598712
+        },
+        {
+          "id": "DA_Renekton19",
+          "name": "雷克顿",
+          "star": 2,
+          "count": 134,
+          "avg_place": 4.4212338275985035
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 1,
+          "count": 133,
+          "avg_place": 4.2699987619498705
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 2,
+          "count": 117,
+          "avg_place": 3.2215880480298016
+        },
+        {
+          "id": "DA_Zoe19",
+          "name": "佐伊",
+          "star": 1,
+          "count": 113,
+          "avg_place": 4.114253844904069
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "star": 1,
+          "count": 106,
+          "avg_place": 5.516236889176938
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 2,
+          "count": 90,
+          "avg_place": 2.2706918895266894
+        },
+        {
+          "id": "DA_Yunara19",
+          "name": "芸阿娜",
+          "star": 1,
+          "count": 87,
+          "avg_place": 5.057537090969781
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 2,
+          "count": 75,
+          "avg_place": 2.009044352290013
+        },
+        {
+          "id": "DA_Renekton19",
+          "name": "雷克顿",
+          "star": 3,
+          "count": 70,
+          "avg_place": 4.458330410267604
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 1,
+          "count": 66,
+          "avg_place": 3.86672924102565
+        },
+        {
+          "id": "DA_Viego19",
+          "name": "佛耶戈",
+          "star": 2,
+          "count": 64,
+          "avg_place": 3.1812342324276854
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 1,
+          "count": 63,
+          "avg_place": 3.6508890692026
+        },
+        {
+          "id": "DA_Kobuko19",
+          "name": "可酷伯",
+          "star": 2,
+          "count": 63,
+          "avg_place": 5.175879953504808
+        },
+        {
+          "id": "DA_Lulu19",
+          "name": "璐璐",
+          "star": 1,
+          "count": 57,
+          "avg_place": 5.914050573835764
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 2,
+          "count": 57,
+          "avg_place": 3.7857860755088906
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 1,
+          "count": 56,
+          "avg_place": 3.3896513113033766
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 2,
+          "count": 56,
+          "avg_place": 4.424318791401092
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 2,
+          "count": 53,
+          "avg_place": 3.924601111468371
+        },
+        {
+          "id": "DA_Kayle19",
+          "name": "凯尔",
+          "star": 1,
+          "count": 50,
+          "avg_place": 3.7171750007720017
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 2,
+          "count": 46,
+          "avg_place": 2.2215674762219644
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 1,
+          "count": 46,
+          "avg_place": 3.2791977566090837
+        },
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿狸",
+          "star": 2,
+          "count": 41,
+          "avg_place": 2.755906605929106
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 2,
+          "count": 38,
+          "avg_place": 2.235860258101996
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 1,
+          "count": 36,
+          "avg_place": 4.077398991104825
+        },
+        {
+          "id": "DA_Zoe19",
+          "name": "佐伊",
+          "star": 2,
+          "count": 30,
+          "avg_place": 5.095056643236338
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 1,
+          "count": 30,
+          "avg_place": 4.488625974643916
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 1,
+          "count": 25,
+          "avg_place": 3.553597900196274
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 2,
+          "count": 25,
+          "avg_place": 3.375833005338616
+        },
+        {
+          "id": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "star": 2,
+          "count": 24,
+          "avg_place": 3.6216286027890607
+        },
+        {
+          "id": "DA_Kobuko19",
+          "name": "可酷伯",
+          "star": 3,
+          "count": 23,
+          "avg_place": 4.048348613849341
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 1,
+          "count": 23,
+          "avg_place": 1.9201658806765731
+        },
+        {
+          "id": "DA_Yunara19",
+          "name": "芸阿娜",
+          "star": 2,
+          "count": 23,
+          "avg_place": 3.5029722607816316
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "萨勒芬妮",
+          "star": 3,
+          "count": 22,
+          "avg_place": 4.774822579228211
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里奥",
+          "star": 1,
+          "count": 22,
+          "avg_place": 3.84146583055336
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 4,
+          "count": 19,
+          "avg_place": 2.574463592254008
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "萨勒芬妮",
+          "star": 2,
+          "count": 15,
+          "avg_place": 5.366533456362138
+        },
+        {
+          "id": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "star": 1,
+          "count": 14,
+          "avg_place": 3.8333333246725183
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿木木",
+          "star": 1,
+          "count": 14,
+          "avg_place": 5.833333366550506
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 2,
+          "count": 14,
+          "avg_place": 3.239300111307618
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 2,
+          "count": 12,
+          "avg_place": 2.765734387482456
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 2,
+          "count": 11,
+          "avg_place": 1.207253886652555
+        },
+        {
+          "id": "DA_Vladimir19",
+          "name": "弗拉基米尔",
+          "star": 1,
+          "count": 11,
+          "avg_place": 2.680191690370722
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "瑟提",
+          "star": 1,
+          "count": 11,
+          "avg_place": 4.289056203876411
+        },
+        {
+          "id": "DA_Kobuko19",
+          "name": "可酷伯",
+          "star": 1,
+          "count": 11,
+          "avg_place": 6.235651454757628
+        },
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "star": 1,
+          "count": 10,
+          "avg_place": 5.134751767730318
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 1,
+          "count": 9,
+          "avg_place": 7.066666013428635
+        },
+        {
+          "id": "DA_Tristana19",
+          "name": "崔丝塔娜",
+          "star": 1,
+          "count": 9,
+          "avg_place": 4.908284029887062
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 2,
+          "count": 9,
+          "avg_place": 2.9324452931413525
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里奥",
+          "star": 2,
+          "count": 9,
+          "avg_place": 4.713983058408768
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 1,
+          "count": 9,
+          "avg_place": 3.488743364256156
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "永恩",
+          "star": 1,
+          "count": 8,
+          "avg_place": 3.60035797210813
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "蕾欧娜",
+          "star": 1,
+          "count": 8,
+          "avg_place": 3.4820144070305825
+        },
+        {
+          "id": "DA_Kayn19",
+          "name": "凯隐",
+          "star": 1,
+          "count": 8,
+          "avg_place": 4.595313271035624
+        },
+        {
+          "id": "DA_Tibbers19",
+          "name": "提伯斯",
+          "star": 1,
+          "count": 8,
+          "avg_place": 4.7412587821842855
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "star": 1,
+          "count": 8,
+          "avg_place": 4.086995883397235
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 2,
+          "count": 7,
+          "avg_place": 2.290647488861164
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 2,
+          "count": 7,
+          "avg_place": 2.0342521463016596
+        },
+        {
+          "id": "DA_Kayle19",
+          "name": "凯尔",
+          "star": 2,
+          "count": 7,
+          "avg_place": 2.7656967763347815
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 2,
+          "count": 6,
+          "avg_place": 4.200000029802322
+        },
+        {
+          "id": "DA_Yuumi19",
+          "name": "悠米",
+          "star": 1,
+          "count": 6,
+          "avg_place": 3.5301045797894663
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "卢锡安",
+          "star": 1,
+          "count": 5,
+          "avg_place": 3.0752688287359997
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 3,
+          "count": 5,
+          "avg_place": 4.442870844095642
+        }
+      ],
+      "traits": [
+        {
+          "id": "DA_Arcanist19",
+          "name": "法师",
+          "amount": 1,
+          "count": 11067,
+          "avg_place": 4.218530619234693
+        },
+        {
+          "id": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "amount": 1,
+          "count": 10963,
+          "avg_place": 4.209466130332494
+        },
+        {
+          "id": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "amount": 1,
+          "count": 9708,
+          "avg_place": 4.240988367967482
+        },
+        {
+          "id": "DA_Choreographer19",
+          "name": "编舞师",
+          "amount": 1,
+          "count": 8997,
+          "avg_place": 4.255694365465892
+        },
+        {
+          "id": "DA_OceanSong19",
+          "name": "海之歌",
+          "amount": 1,
+          "count": 8713,
+          "avg_place": 4.592572797352314
+        },
+        {
+          "id": "DA_Juggernaut19",
+          "name": "主宰",
+          "amount": 1,
+          "count": 5884,
+          "avg_place": 5.208768093096835
+        },
+        {
+          "id": "DA_Juggernaut19",
+          "name": "主宰",
+          "amount": 2,
+          "count": 5235,
+          "avg_place": 3.1208055786996587
+        },
+        {
+          "id": "DA_OceanSong19",
+          "name": "海之歌",
+          "amount": 2,
+          "count": 2344,
+          "avg_place": 2.86106178940989
+        },
+        {
+          "id": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "amount": 2,
+          "count": 1212,
+          "avg_place": 4.125999671204606
+        },
+        {
+          "id": "DA_Choreographer19",
+          "name": "编舞师",
+          "amount": 2,
+          "count": 1149,
+          "avg_place": 4.0060157673859775
+        },
+        {
+          "id": "DA_Garen19_UniqueTrait",
+          "name": "合成器浪潮",
+          "amount": 1,
+          "count": 939,
+          "avg_place": 3.392353632997738
+        },
+        {
+          "id": "DA_Nidalee19_UniqueTrait",
+          "name": "马里亚奇",
+          "amount": 1,
+          "count": 473,
+          "avg_place": 2.8398414062014883
+        },
+        {
+          "id": "DA_Choreographer19",
+          "name": "编舞师",
+          "amount": 3,
+          "count": 332,
+          "avg_place": 2.9826233805871416
+        },
+        {
+          "id": "DA_RnB19",
+          "name": "R&B",
+          "amount": 1,
+          "count": 297,
+          "avg_place": 3.3895950624103452
+        },
+        {
+          "id": "DA_Zeri19_UniqueTrait",
+          "name": "哥特",
+          "amount": 1,
+          "count": 249,
+          "avg_place": 3.1467311544149843
+        },
+        {
+          "id": "DA_Rell19_UniqueTrait",
+          "name": "节奏大师",
+          "amount": 1,
+          "count": 229,
+          "avg_place": 3.3469353852588664
+        },
+        {
+          "id": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "amount": 3,
+          "count": 139,
+          "avg_place": 3.598043970418064
+        },
+        {
+          "id": "DA_Heartsteel19",
+          "name": "心之钢",
+          "amount": 1,
+          "count": 120,
+          "avg_place": 4.052785677821813
+        },
+        {
+          "id": "DA_Frontman19",
+          "name": "主唱",
+          "amount": 1,
+          "count": 113,
+          "avg_place": 4.3897610028221905
+        },
+        {
+          "id": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "amount": 2,
+          "count": 102,
+          "avg_place": 4.95837442810708
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "阿萝拉 / 阿利斯塔",
+      "team_planner_code": "024213f440042d4393ed3f3414414420TFTSet19",
+      "games": 27232,
+      "play_rate": 0.04666393637857558,
+      "avg_place": 4.239128784359991,
+      "top4_rate": 0.5642626321974148,
+      "win_rate": 0.10825499412455934,
+      "carries": [
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "carry_score": 2.9319619286176617
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "carry_score": 2.9084491362578766
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "carry_score": 1.9804980011472415
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "carry_score": 1.6056826916964306
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "carry_score": 1.3571479354974525
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 2,
+          "count": 25964,
+          "avg_place": 4.080782947018793
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 2,
+          "count": 24402,
+          "avg_place": 3.964855500680741
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯维因",
+          "star": 2,
+          "count": 22915,
+          "avg_place": 4.03951692529821
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 2,
+          "count": 22381,
+          "avg_place": 3.9039143317256335
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里奥",
+          "star": 2,
+          "count": 21473,
+          "avg_place": 3.9899910159269503
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 2,
+          "count": 19460,
+          "avg_place": 3.955156910593856
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "star": 1,
+          "count": 19437,
+          "avg_place": 4.7041443420937235
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 2,
+          "count": 18513,
+          "avg_place": 3.7603306254420463
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 1,
+          "count": 8264,
+          "avg_place": 5.252156014830151
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 1,
+          "count": 7614,
+          "avg_place": 4.942368028463735
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "star": 2,
+          "count": 7148,
+          "avg_place": 2.762864244682042
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里奥",
+          "star": 1,
+          "count": 5700,
+          "avg_place": 5.157379155491572
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 1,
+          "count": 4711,
+          "avg_place": 5.864703050792236
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯维因",
+          "star": 1,
+          "count": 4300,
+          "avg_place": 5.30846774464127
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 1,
+          "count": 3765,
+          "avg_place": 3.270228209346421
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 1,
+          "count": 3013,
+          "avg_place": 6.547364690010575
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 1,
+          "count": 2124,
+          "avg_place": 3.469130353220982
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 2,
+          "count": 1843,
+          "avg_place": 2.481033406743364
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 1,
+          "count": 1712,
+          "avg_place": 6.434316064523297
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 2,
+          "count": 1123,
+          "avg_place": 3.053540615219787
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 1,
+          "count": 686,
+          "avg_place": 2.5024146340485927
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 1,
+          "count": 440,
+          "avg_place": 3.4822865538951113
+        },
+        {
+          "id": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "star": 1,
+          "count": 392,
+          "avg_place": 3.575053599199313
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 1,
+          "count": 377,
+          "avg_place": 4.056043158881018
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "卢锡安",
+          "star": 1,
+          "count": 376,
+          "avg_place": 3.505403883931863
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 1,
+          "count": 350,
+          "avg_place": 3.2269930704243035
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "star": 1,
+          "count": 299,
+          "avg_place": 3.100264534437025
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 1,
+          "count": 293,
+          "avg_place": 3.1145990787847664
+        },
+        {
+          "id": "DA_Smeech19",
+          "name": "史密奇",
+          "star": 1,
+          "count": 290,
+          "avg_place": 2.25989901376075
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 2,
+          "count": 242,
+          "avg_place": 1.748471300847378
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 2,
+          "count": 209,
+          "avg_place": 2.606448509394452
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 3,
+          "count": 204,
+          "avg_place": 1.0843404907495162
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 2,
+          "count": 184,
+          "avg_place": 2.298421852159581
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 2,
+          "count": 160,
+          "avg_place": 2.650175544140947
+        },
+        {
+          "id": "DA_Camille19",
+          "name": "卡蜜尔",
+          "star": 1,
+          "count": 151,
+          "avg_place": 4.923270966952022
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 3,
+          "count": 130,
+          "avg_place": 1.010480110765665
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 1,
+          "count": 124,
+          "avg_place": 3.4548555186562737
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 1,
+          "count": 120,
+          "avg_place": 3.570879225190334
+        },
+        {
+          "id": "DA_Smeech19",
+          "name": "史密奇",
+          "star": 2,
+          "count": 109,
+          "avg_place": 1.9540236326304272
+        },
+        {
+          "id": "DA_Vayne19",
+          "name": "薇恩",
+          "star": 1,
+          "count": 102,
+          "avg_place": 3.218800285603368
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "永恩",
+          "star": 1,
+          "count": 100,
+          "avg_place": 3.3988594005061654
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 3,
+          "count": 82,
+          "avg_place": 1.096544667752797
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 1,
+          "count": 73,
+          "avg_place": 4.969156053213011
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "star": 2,
+          "count": 67,
+          "avg_place": 3.278933052322223
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 2,
+          "count": 65,
+          "avg_place": 2.935047240489863
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "瑟提",
+          "star": 1,
+          "count": 54,
+          "avg_place": 3.489480792555857
+        },
+        {
+          "id": "DA_Varus19",
+          "name": "韦鲁斯",
+          "star": 1,
+          "count": 54,
+          "avg_place": 5.247195272905646
+        },
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "star": 1,
+          "count": 52,
+          "avg_place": 3.5344864825882594
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 1,
+          "count": 52,
+          "avg_place": 2.902426500961353
+        },
+        {
+          "id": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "star": 1,
+          "count": 44,
+          "avg_place": 3.3791984635476964
+        },
+        {
+          "id": "DA_Vladimir19",
+          "name": "弗拉基米尔",
+          "star": 1,
+          "count": 39,
+          "avg_place": 4.396836721074837
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 1,
+          "count": 36,
+          "avg_place": 3.709105269741968
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 2,
+          "count": 35,
+          "avg_place": 2.533666467068081
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 1,
+          "count": 31,
+          "avg_place": 4.2370035061387705
+        },
+        {
+          "id": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "star": 2,
+          "count": 30,
+          "avg_place": 3.6040693106285584
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 3,
+          "count": 30,
+          "avg_place": 1.037919126242432
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 2,
+          "count": 28,
+          "avg_place": 5.075670011727826
+        },
+        {
+          "id": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "star": 2,
+          "count": 27,
+          "avg_place": 3.679905913670395
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 1,
+          "count": 26,
+          "avg_place": 3.5086951828614388
+        },
+        {
+          "id": "DA_Sona19",
+          "name": "娑娜",
+          "star": 1,
+          "count": 25,
+          "avg_place": 2.122483092378432
+        },
+        {
+          "id": "DA_Ziggs19",
+          "name": "吉格斯",
+          "star": 1,
+          "count": 24,
+          "avg_place": 3.244428202778132
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 1,
+          "count": 24,
+          "avg_place": 5.019831628243053
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 1,
+          "count": 24,
+          "avg_place": 5.635854581163404
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 2,
+          "count": 23,
+          "avg_place": 3.7516832867959584
+        },
+        {
+          "id": "DA_Vayne19",
+          "name": "薇恩",
+          "star": 2,
+          "count": 22,
+          "avg_place": 3.176492527584405
+        },
+        {
+          "id": "DA_Kayn19",
+          "name": "凯隐",
+          "star": 1,
+          "count": 21,
+          "avg_place": 4.132504902354377
+        },
+        {
+          "id": "DA_Yunara19",
+          "name": "芸阿娜",
+          "star": 1,
+          "count": 20,
+          "avg_place": 3.899246887293354
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 2,
+          "count": 18,
+          "avg_place": 4.750920699520791
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "卢锡安",
+          "star": 2,
+          "count": 18,
+          "avg_place": 3.0565978619771395
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "永恩",
+          "star": 2,
+          "count": 17,
+          "avg_place": 1.8149746692146325
+        },
+        {
+          "id": "DA_Viego19",
+          "name": "佛耶戈",
+          "star": 1,
+          "count": 16,
+          "avg_place": 2.907328971497113
+        },
+        {
+          "id": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "star": 1,
+          "count": 16,
+          "avg_place": 3.755818398109744
+        },
+        {
+          "id": "DA_Karthus19",
+          "name": "卡尔萨斯",
+          "star": 1,
+          "count": 16,
+          "avg_place": 5.355838544230641
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 2,
+          "count": 16,
+          "avg_place": 3.5456565100530577
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯维因",
+          "star": 3,
+          "count": 15,
+          "avg_place": 2.7912984433403545
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "蕾欧娜",
+          "star": 1,
+          "count": 15,
+          "avg_place": 2.873049249533506
+        },
+        {
+          "id": "DA_Briar19",
+          "name": "贝蕾亚",
+          "star": 1,
+          "count": 14,
+          "avg_place": 2.804752440120237
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿木木",
+          "star": 1,
+          "count": 14,
+          "avg_place": 3.654642314550689
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 1,
+          "count": 13,
+          "avg_place": 4.833880182809603
+        },
+        {
+          "id": "DA_Camille19",
+          "name": "卡蜜尔",
+          "star": 2,
+          "count": 12,
+          "avg_place": 4.304776253064984
+        },
+        {
+          "id": "DA_Vladimir19",
+          "name": "弗拉基米尔",
+          "star": 2,
+          "count": 12,
+          "avg_place": 2.980691051659355
+        },
+        {
+          "id": "DA_Sona19",
+          "name": "娑娜",
+          "star": 2,
+          "count": 11,
+          "avg_place": 1.700000005424372
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 3,
+          "count": 11,
+          "avg_place": 2.544849343120381
+        },
+        {
+          "id": "DA_Elise19",
+          "name": "伊莉丝",
+          "star": 1,
+          "count": 11,
+          "avg_place": 4.963865477375908
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 2,
+          "count": 10,
+          "avg_place": 5.277970198505835
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "star": 1,
+          "count": 10,
+          "avg_place": 5.635253610738011
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 1,
+          "count": 9,
+          "avg_place": 5.004451452720707
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 1,
+          "count": 9,
+          "avg_place": 2.9871881947797836
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 2,
+          "count": 9,
+          "avg_place": 3.5573376148137155
+        },
+        {
+          "id": "DA_Renekton19",
+          "name": "雷克顿",
+          "star": 1,
+          "count": 9,
+          "avg_place": 3.9324966064185656
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 1,
+          "count": 8,
+          "avg_place": 3.681483578697159
+        },
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿狸",
+          "star": 1,
+          "count": 7,
+          "avg_place": 1.6650020884180745
+        },
+        {
+          "id": "DA_Zoe19",
+          "name": "佐伊",
+          "star": 1,
+          "count": 7,
+          "avg_place": 4.621417314973038
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "蕾欧娜",
+          "star": 2,
+          "count": 7,
+          "avg_place": 3.975488152839866
+        },
+        {
+          "id": "DA_Yuumi19",
+          "name": "悠米",
+          "star": 1,
+          "count": 7,
+          "avg_place": 3.8310037181441055
+        },
+        {
+          "id": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "star": 1,
+          "count": 6,
+          "avg_place": 3.2401315381106204
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 1,
+          "count": 6,
+          "avg_place": 3.412822343755727
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "瑟提",
+          "star": 2,
+          "count": 6,
+          "avg_place": 6.334851954928539
+        },
+        {
+          "id": "DA_Lux19",
+          "name": "拉克丝",
+          "star": 1,
+          "count": 5,
+          "avg_place": 5.537714981150421
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 2,
+          "count": 5,
+          "avg_place": 5.750000013451427
+        }
+      ],
+      "traits": [
+        {
+          "id": "DA_Alistar19_UniqueTrait",
+          "name": "乡村音乐",
+          "amount": 1,
+          "count": 27185,
+          "avg_place": 4.237994277522382
+        },
+        {
+          "id": "DA_Frontman19",
+          "name": "主唱",
+          "amount": 1,
+          "count": 27061,
+          "avg_place": 4.240072117977166
+        },
+        {
+          "id": "DA_Arcanist19",
+          "name": "法师",
+          "amount": 1,
+          "count": 26784,
+          "avg_place": 4.218683977130653
+        },
+        {
+          "id": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "amount": 1,
+          "count": 26149,
+          "avg_place": 4.252334192065135
+        },
+        {
+          "id": "DA_Jazz19",
+          "name": "爵士乐",
+          "amount": 1,
+          "count": 26011,
+          "avg_place": 4.276794526827987
+        },
+        {
+          "id": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "amount": 1,
+          "count": 25715,
+          "avg_place": 4.194898031984226
+        },
+        {
+          "id": "DA_RnB19",
+          "name": "R&B",
+          "amount": 1,
+          "count": 21300,
+          "avg_place": 4.540262042409234
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 1,
+          "count": 20940,
+          "avg_place": 4.387913853492617
+        },
+        {
+          "id": "DA_Rell19_UniqueTrait",
+          "name": "节奏大师",
+          "amount": 1,
+          "count": 5605,
+          "avg_place": 3.011330064362523
+        },
+        {
+          "id": "DA_RnB19",
+          "name": "R&B",
+          "amount": 2,
+          "count": 5539,
+          "avg_place": 2.982605793287199
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 2,
+          "count": 5077,
+          "avg_place": 3.6880959062833463
+        },
+        {
+          "id": "DA_Jazz19",
+          "name": "爵士乐",
+          "amount": 2,
+          "count": 990,
+          "avg_place": 2.9881156940503852
+        },
+        {
+          "id": "DA_Rakan19_UniqueTrait",
+          "name": "幻翎BOYS",
+          "amount": 1,
+          "count": 928,
+          "avg_place": 2.307086129244464
+        },
+        {
+          "id": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "amount": 2,
+          "count": 812,
+          "avg_place": 3.408718334655621
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 3,
+          "count": 762,
+          "avg_place": 3.3517025505219995
+        },
+        {
+          "id": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "amount": 2,
+          "count": 693,
+          "avg_place": 4.123492637311016
+        },
+        {
+          "id": "DA_TwistedFate19_UniqueTrait",
+          "name": "探戈",
+          "amount": 1,
+          "count": 648,
+          "avg_place": 3.2024174916511754
+        },
+        {
+          "id": "DA_Nunu19_UniqueTrait",
+          "name": "迪斯科",
+          "amount": 1,
+          "count": 533,
+          "avg_place": 2.911868045411272
+        },
+        {
+          "id": "DA_Heartsteel19",
+          "name": "心之钢",
+          "amount": 1,
+          "count": 509,
+          "avg_place": 3.618088043934821
+        },
+        {
+          "id": "DA_Zeri19_UniqueTrait",
+          "name": "哥特",
+          "amount": 1,
+          "count": 451,
+          "avg_place": 2.955722065939806
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "奇亚娜 / 伊芙琳",
+      "team_planner_code": "0240f4034213fc3fe4113e93ee3f3449TFTSet19",
+      "games": 20221,
+      "play_rate": 0.034650097587807606,
+      "avg_place": 4.282226839422748,
+      "top4_rate": 0.5436427476385935,
+      "win_rate": 0.11928193462242223,
+      "carries": [
+        {
+          "id": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "carry_score": 2.972239153417517
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "carry_score": 2.7970771028868886
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "carry_score": 1.9175127434966093
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "carry_score": 1.1093987662278777
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "carry_score": 0.865062692175786
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "star": 3,
+          "count": 19325,
+          "avg_place": 4.17261446419034
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "star": 2,
+          "count": 16784,
+          "avg_place": 4.388496847754377
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 3,
+          "count": 14872,
+          "avg_place": 4.014758616885509
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "star": 3,
+          "count": 13904,
+          "avg_place": 3.5526411295976885
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 2,
+          "count": 13512,
+          "avg_place": 4.66754709062326
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 2,
+          "count": 13350,
+          "avg_place": 4.263689459456773
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 2,
+          "count": 6724,
+          "avg_place": 2.963239005434115
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 1,
+          "count": 6679,
+          "avg_place": 4.551369870312749
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "star": 2,
+          "count": 6419,
+          "avg_place": 5.86269229726787
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 3,
+          "count": 6068,
+          "avg_place": 3.2587673672002215
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 1,
+          "count": 5938,
+          "avg_place": 4.3049178077790415
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 2,
+          "count": 5251,
+          "avg_place": 5.006872453955442
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 2,
+          "count": 5111,
+          "avg_place": 3.012903352968254
+        },
+        {
+          "id": "DA_Akali_TrueDamage19",
+          "name": "阿卡丽",
+          "star": 1,
+          "count": 1933,
+          "avg_place": 2.65160094392885
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 3,
+          "count": 1700,
+          "avg_place": 3.177548335316653
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "star": 1,
+          "count": 1386,
+          "avg_place": 2.5453653431539895
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 1,
+          "count": 1354,
+          "avg_place": 5.472801064190943
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "蕾欧娜",
+          "star": 1,
+          "count": 1143,
+          "avg_place": 3.5504701818724778
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "star": 3,
+          "count": 1004,
+          "avg_place": 3.9487555873529847
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 1,
+          "count": 984,
+          "avg_place": 4.284598738545188
+        },
+        {
+          "id": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "star": 2,
+          "count": 905,
+          "avg_place": 6.695452608687149
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凯南",
+          "star": 1,
+          "count": 889,
+          "avg_place": 4.910581770187272
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉娅",
+          "star": 2,
+          "count": 888,
+          "avg_place": 4.395221774273874
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "蕾欧娜",
+          "star": 2,
+          "count": 884,
+          "avg_place": 2.4277100151429893
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 2,
+          "count": 733,
+          "avg_place": 4.420701553254969
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "star": 2,
+          "count": 674,
+          "avg_place": 1.726206983627048
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 1,
+          "count": 662,
+          "avg_place": 5.839285417315354
+        },
+        {
+          "id": "DA_Akali_TrueDamage19",
+          "name": "阿卡丽",
+          "star": 2,
+          "count": 542,
+          "avg_place": 1.7528330809263164
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 1,
+          "count": 332,
+          "avg_place": 3.721853486146746
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 1,
+          "count": 296,
+          "avg_place": 2.8452573840721844
+        },
+        {
+          "id": "DA_Yasuo19",
+          "name": "亚索",
+          "star": 1,
+          "count": 277,
+          "avg_place": 3.575432251070366
+        },
+        {
+          "id": "DA_Neeko19",
+          "name": "妮蔻",
+          "star": 2,
+          "count": 266,
+          "avg_place": 4.264049577037854
+        },
+        {
+          "id": "DA_Neeko19",
+          "name": "妮蔻",
+          "star": 1,
+          "count": 229,
+          "avg_place": 4.00707287148278
+        },
+        {
+          "id": "DA_Senna19",
+          "name": "赛娜",
+          "star": 1,
+          "count": 214,
+          "avg_place": 3.427839788092605
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 3,
+          "count": 213,
+          "avg_place": 4.551317601657116
+        },
+        {
+          "id": "DA_Yasuo19",
+          "name": "亚索",
+          "star": 2,
+          "count": 201,
+          "avg_place": 2.8795273210805803
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉娅",
+          "star": 3,
+          "count": 190,
+          "avg_place": 4.106770987643369
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉娅",
+          "star": 1,
+          "count": 147,
+          "avg_place": 4.396190758818327
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 1,
+          "count": 144,
+          "avg_place": 2.996017125297082
+        },
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿狸",
+          "star": 1,
+          "count": 130,
+          "avg_place": 3.8345142586348806
+        },
+        {
+          "id": "DA_Senna19",
+          "name": "赛娜",
+          "star": 2,
+          "count": 130,
+          "avg_place": 3.9798474937191695
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 1,
+          "count": 121,
+          "avg_place": 2.902714937542163
+        },
+        {
+          "id": "DA_KaiSa19",
+          "name": "卡莎",
+          "star": 1,
+          "count": 108,
+          "avg_place": 4.016533272396408
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 2,
+          "count": 98,
+          "avg_place": 2.369959702973901
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 2,
+          "count": 98,
+          "avg_place": 1.8994556356336256
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 1,
+          "count": 92,
+          "avg_place": 5.754826015428607
+        },
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "star": 2,
+          "count": 81,
+          "avg_place": 4.676319026825953
+        },
+        {
+          "id": "DA_Lux19",
+          "name": "拉克丝",
+          "star": 1,
+          "count": 78,
+          "avg_place": 4.71268479553462
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "star": 1,
+          "count": 78,
+          "avg_place": 7.151533435996781
+        },
+        {
+          "id": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "star": 1,
+          "count": 71,
+          "avg_place": 4.126802861675458
+        },
+        {
+          "id": "DA_Lux19",
+          "name": "拉克丝",
+          "star": 3,
+          "count": 70,
+          "avg_place": 3.9330686409697297
+        },
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿狸",
+          "star": 2,
+          "count": 69,
+          "avg_place": 2.89797839975574
+        },
+        {
+          "id": "DA_AkaliKDA19",
+          "name": "阿卡丽",
+          "star": 1,
+          "count": 65,
+          "avg_place": 3.0132973733836392
+        },
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "star": 1,
+          "count": 65,
+          "avg_place": 5.026015267843123
+        },
+        {
+          "id": "DA_Lux19",
+          "name": "拉克丝",
+          "star": 2,
+          "count": 59,
+          "avg_place": 4.0348399209822965
+        },
+        {
+          "id": "DA_KaiSa19",
+          "name": "卡莎",
+          "star": 2,
+          "count": 58,
+          "avg_place": 3.560421404042132
+        },
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "star": 3,
+          "count": 53,
+          "avg_place": 4.017325323892367
+        },
+        {
+          "id": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "star": 4,
+          "count": 46,
+          "avg_place": 2.3956837707934673
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 1,
+          "count": 39,
+          "avg_place": 3.126784377497066
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "永恩",
+          "star": 1,
+          "count": 39,
+          "avg_place": 2.952241251043673
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 1,
+          "count": 37,
+          "avg_place": 4.05913235240889
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "萨勒芬妮",
+          "star": 3,
+          "count": 35,
+          "avg_place": 3.4655373401002554
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "star": 1,
+          "count": 32,
+          "avg_place": 4.792555672215617
+        },
+        {
+          "id": "DA_Senna19",
+          "name": "赛娜",
+          "star": 3,
+          "count": 32,
+          "avg_place": 3.915532931316216
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "纳尔",
+          "star": 2,
+          "count": 32,
+          "avg_place": 6.139919858395674
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 2,
+          "count": 28,
+          "avg_place": 2.3068765604218417
+        },
+        {
+          "id": "DA_Kayn19",
+          "name": "凯隐",
+          "star": 1,
+          "count": 26,
+          "avg_place": 4.632781868234469
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "瑟提",
+          "star": 1,
+          "count": 25,
+          "avg_place": 4.248389802986826
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "star": 3,
+          "count": 25,
+          "avg_place": 4.380699649823391
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 2,
+          "count": 24,
+          "avg_place": 2.051968904308656
+        },
+        {
+          "id": "DA_Neeko19",
+          "name": "妮蔻",
+          "star": 3,
+          "count": 22,
+          "avg_place": 5.051805033184239
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "纳尔",
+          "star": 1,
+          "count": 22,
+          "avg_place": 5.421421563386861
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 1,
+          "count": 22,
+          "avg_place": 5.124441708021639
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 1,
+          "count": 22,
+          "avg_place": 3.9453621320669754
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 2,
+          "count": 20,
+          "avg_place": 4.178410088762096
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿木木",
+          "star": 3,
+          "count": 19,
+          "avg_place": 3.810906816880883
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 3,
+          "count": 18,
+          "avg_place": 1.0626379211214243
+        },
+        {
+          "id": "DA_Alune19",
+          "name": "拉露恩",
+          "star": 1,
+          "count": 18,
+          "avg_place": 2.568652319333513
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿木木",
+          "star": 1,
+          "count": 17,
+          "avg_place": 4.660632209768708
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 1,
+          "count": 17,
+          "avg_place": 4.303089587425819
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "永恩",
+          "star": 2,
+          "count": 17,
+          "avg_place": 2.837103847889643
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 1,
+          "count": 17,
+          "avg_place": 3.2375946855063704
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 1,
+          "count": 16,
+          "avg_place": 4.902864686602498
+        },
+        {
+          "id": "DA_Sona19",
+          "name": "娑娜",
+          "star": 1,
+          "count": 16,
+          "avg_place": 2.320917630913379
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 1,
+          "count": 14,
+          "avg_place": 3.891638392120405
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 3,
+          "count": 14,
+          "avg_place": 1.2935782525637864
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "瑟提",
+          "star": 2,
+          "count": 13,
+          "avg_place": 4.7612732109017735
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿木木",
+          "star": 2,
+          "count": 13,
+          "avg_place": 6.081474455611641
+        },
+        {
+          "id": "DA_Karthus19",
+          "name": "卡尔萨斯",
+          "star": 1,
+          "count": 13,
+          "avg_place": 5.324379012841432
+        },
+        {
+          "id": "DA_Bard19",
+          "name": "巴德",
+          "star": 1,
+          "count": 13,
+          "avg_place": 3.846991099881554
+        },
+        {
+          "id": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "star": 2,
+          "count": 13,
+          "avg_place": 4.781161240147394
+        },
+        {
+          "id": "DA_Yunara19",
+          "name": "芸阿娜",
+          "star": 1,
+          "count": 12,
+          "avg_place": 4.829965128195989
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "卢锡安",
+          "star": 1,
+          "count": 12,
+          "avg_place": 3.711365641462335
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 1,
+          "count": 11,
+          "avg_place": 4.587065011920487
+        },
+        {
+          "id": "DA_Vladimir19",
+          "name": "弗拉基米尔",
+          "star": 1,
+          "count": 11,
+          "avg_place": 2.6860481305316037
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "star": 1,
+          "count": 10,
+          "avg_place": 4.6006710814906215
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "内瑟斯",
+          "star": 2,
+          "count": 10,
+          "avg_place": 4.902863073816521
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 1,
+          "count": 9,
+          "avg_place": 4.839844986972299
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里奥",
+          "star": 1,
+          "count": 9,
+          "avg_place": 3.070327310744561
+        },
+        {
+          "id": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "star": 1,
+          "count": 9,
+          "avg_place": 3.5961789674177504
+        }
+      ],
+      "traits": [
+        {
+          "id": "DA_Juggernaut19",
+          "name": "主宰",
+          "amount": 1,
+          "count": 20131,
+          "avg_place": 4.27972270199705
+        },
+        {
+          "id": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "amount": 1,
+          "count": 18335,
+          "avg_place": 4.288430499649491
+        },
+        {
+          "id": "DA_Bodyguard19",
+          "name": "护卫",
+          "amount": 1,
+          "count": 18067,
+          "avg_place": 4.246861308157085
+        },
+        {
+          "id": "DA_Heartsteel19",
+          "name": "心之钢",
+          "amount": 1,
+          "count": 16493,
+          "avg_place": 4.250364978805638
+        },
+        {
+          "id": "DA_KDA19",
+          "name": "K/DA",
+          "amount": 2,
+          "count": 14682,
+          "avg_place": 4.210159903821467
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 2,
+          "count": 8102,
+          "avg_place": 5.033540267315974
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 3,
+          "count": 6591,
+          "avg_place": 3.631678892243062
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 4,
+          "count": 3314,
+          "avg_place": 2.768665149654265
+        },
+        {
+          "id": "DA_KDA19",
+          "name": "K/DA",
+          "amount": 3,
+          "count": 3053,
+          "avg_place": 3.441676404359322
+        },
+        {
+          "id": "DA_Akali_TrueDamage19_UniqueTrait",
+          "name": "说唱女王",
+          "amount": 1,
+          "count": 2471,
+          "avg_place": 2.4555729856799746
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 1,
+          "count": 2211,
+          "avg_place": 5.734566531602421
+        },
+        {
+          "id": "DA_KDA19",
+          "name": "K/DA",
+          "amount": 1,
+          "count": 1929,
+          "avg_place": 6.400934709531005
+        },
+        {
+          "id": "DA_Collab19",
+          "name": "合奏",
+          "amount": 1,
+          "count": 1025,
+          "avg_place": 4.304382457552533
+        },
+        {
+          "id": "DA_Prodigy19",
+          "name": "天才",
+          "amount": 1,
+          "count": 935,
+          "avg_place": 4.111100603202988
+        },
+        {
+          "id": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "amount": 2,
+          "count": 862,
+          "avg_place": 2.782729268178094
+        },
+        {
+          "id": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "amount": 4,
+          "count": 723,
+          "avg_place": 5.708364978369342
+        },
+        {
+          "id": "DA_RnB19",
+          "name": "R&B",
+          "amount": 1,
+          "count": 548,
+          "avg_place": 2.707539178325583
+        },
+        {
+          "id": "DA_KDA19",
+          "name": "K/DA",
+          "amount": 4,
+          "count": 457,
+          "avg_place": 3.5354362665703274
+        },
+        {
+          "id": "DA_TwistedFate19_UniqueTrait",
+          "name": "探戈",
+          "amount": 1,
+          "count": 429,
+          "avg_place": 3.4139919921997626
+        },
+        {
+          "id": "DA_Rell19_UniqueTrait",
+          "name": "节奏大师",
+          "amount": 1,
+          "count": 393,
+          "avg_place": 2.6091956795362217
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "薇恩 / 扎克",
+      "team_planner_code": "024024474303f643944943743f441420TFTSet19",
+      "games": 55184,
+      "play_rate": 0.09456164310793605,
+      "avg_place": 4.313282684207548,
+      "top4_rate": 0.5532038271962888,
+      "win_rate": 0.0907690634966657,
+      "carries": [
+        {
+          "id": "DA_Vayne19",
+          "name": "薇恩",
+          "carry_score": 2.913424213014905
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "扎克",
+          "carry_score": 2.746048672900314
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "carry_score": 2.4319143873594617
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "carry_score": 1.299551742122552
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "carry_score": 1.1835811983758546
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Zac19",
+          "name": "扎克",
+          "star": 2,
+          "count": 50986,
+          "avg_place": 4.148500516704733
+        },
+        {
+          "id": "DA_Vayne19",
+          "name": "薇恩",
+          "star": 2,
+          "count": 50968,
+          "avg_place": 4.149473679806541
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 2,
+          "count": 44387,
+          "avg_place": 4.052255951551825
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 2,
+          "count": 43781,
+          "avg_place": 4.14010952175175
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 2,
+          "count": 43031,
+          "avg_place": 3.923963454175757
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "star": 2,
+          "count": 37311,
+          "avg_place": 4.143509588819305
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "纳尔",
+          "star": 2,
+          "count": 35756,
+          "avg_place": 4.095459104170122
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "star": 1,
+          "count": 30985,
+          "avg_place": 5.159100921128849
+        },
+        {
+          "id": "DA_Pyke19",
+          "name": "派克",
+          "star": 2,
+          "count": 21401,
+          "avg_place": 2.955625707477972
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 1,
+          "count": 19079,
+          "avg_place": 4.378973821101487
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 2,
+          "count": 17310,
+          "avg_place": 2.845671185194385
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "star": 1,
+          "count": 13194,
+          "avg_place": 4.834287536028346
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "纳尔",
+          "star": 1,
+          "count": 11794,
+          "avg_place": 4.619821763220556
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 1,
+          "count": 11309,
+          "avg_place": 5.767258710148581
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 1,
+          "count": 10613,
+          "avg_place": 5.0275048875266615
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 1,
+          "count": 6672,
+          "avg_place": 6.336257200611818
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "扎克",
+          "star": 1,
+          "count": 4234,
+          "avg_place": 6.383921511776478
+        },
+        {
+          "id": "DA_Vayne19",
+          "name": "薇恩",
+          "star": 1,
+          "count": 4024,
+          "avg_place": 6.607163493945386
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 2,
+          "count": 3625,
+          "avg_place": 4.024941431440669
+        },
+        {
+          "id": "DA_Draven19",
+          "name": "德莱文",
+          "star": 2,
+          "count": 3384,
+          "avg_place": 3.815094108293888
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 1,
+          "count": 3275,
+          "avg_place": 3.8128223472137535
+        },
+        {
+          "id": "DA_Draven19",
+          "name": "德莱文",
+          "star": 1,
+          "count": 2202,
+          "avg_place": 3.934324984570277
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 1,
+          "count": 1650,
+          "avg_place": 3.088744001890894
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 1,
+          "count": 1551,
+          "avg_place": 2.8646150756831847
+        },
+        {
+          "id": "DA_KaiSa19",
+          "name": "卡莎",
+          "star": 1,
+          "count": 1283,
+          "avg_place": 3.668225850999809
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "芮尔",
+          "star": 2,
+          "count": 1281,
+          "avg_place": 2.3810815907742127
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "莎弥拉",
+          "star": 2,
+          "count": 1166,
+          "avg_place": 3.997629467713007
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 2,
+          "count": 983,
+          "avg_place": 2.4476245165989665
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "蔚",
+          "star": 1,
+          "count": 933,
+          "avg_place": 3.9130785986445367
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布隆",
+          "star": 1,
+          "count": 837,
+          "avg_place": 5.216216507526489
+        },
+        {
+          "id": "DA_Rakan19",
+          "name": "洛",
+          "star": 2,
+          "count": 817,
+          "avg_place": 2.024434812121325
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 1,
+          "count": 525,
+          "avg_place": 3.838946722335233
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "格雷福斯",
+          "star": 3,
+          "count": 419,
+          "avg_place": 1.1595458614328962
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 1,
+          "count": 370,
+          "avg_place": 4.401718685854834
+        },
+        {
+          "id": "DA_Vayne19",
+          "name": "薇恩",
+          "star": 3,
+          "count": 317,
+          "avg_place": 1.105872858984417
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "纳尔",
+          "star": 3,
+          "count": 273,
+          "avg_place": 3.68744730767484
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "奥拉夫",
+          "star": 3,
+          "count": 267,
+          "avg_place": 3.733498581664963
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "star": 3,
+          "count": 243,
+          "avg_place": 3.922171796106562
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯维因",
+          "star": 1,
+          "count": 239,
+          "avg_place": 5.524154693563578
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "约里克",
+          "star": 3,
+          "count": 224,
+          "avg_place": 1.1454145654452774
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 1,
+          "count": 216,
+          "avg_place": 3.693721779958095
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 1,
+          "count": 189,
+          "avg_place": 4.265500172238814
+        },
+        {
+          "id": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "star": 1,
+          "count": 185,
+          "avg_place": 4.28851644979467
+        },
+        {
+          "id": "DA_Camille19",
+          "name": "卡蜜尔",
+          "star": 1,
+          "count": 159,
+          "avg_place": 4.955272897840966
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 1,
+          "count": 157,
+          "avg_place": 3.4940708585402094
+        },
+        {
+          "id": "DA_Aurora19",
+          "name": "阿萝拉",
+          "star": 2,
+          "count": 148,
+          "avg_place": 3.288597010587493
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "star": 2,
+          "count": 147,
+          "avg_place": 3.5131136896298747
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 1,
+          "count": 144,
+          "avg_place": 3.7889136915511914
+        },
+        {
+          "id": "DA_KaiSa19",
+          "name": "卡莎",
+          "star": 2,
+          "count": 138,
+          "avg_place": 3.922734361212256
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "扎克",
+          "star": 3,
+          "count": 138,
+          "avg_place": 1.1891322237235298
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯维因",
+          "star": 2,
+          "count": 127,
+          "avg_place": 5.199524012490532
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 1,
+          "count": 125,
+          "avg_place": 5.294644643957729
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 1,
+          "count": 112,
+          "avg_place": 4.946345217540014
+        },
+        {
+          "id": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "star": 2,
+          "count": 100,
+          "avg_place": 2.6502333526202477
+        },
+        {
+          "id": "DA_Varus19",
+          "name": "韦鲁斯",
+          "star": 1,
+          "count": 91,
+          "avg_place": 4.794804964248032
+        },
+        {
+          "id": "DA_Renekton19",
+          "name": "雷克顿",
+          "star": 1,
+          "count": 85,
+          "avg_place": 5.560834157647583
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "star": 2,
+          "count": 84,
+          "avg_place": 3.21653177321748
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "star": 2,
+          "count": 81,
+          "avg_place": 4.200997987891774
+        },
+        {
+          "id": "DA_Sona19",
+          "name": "娑娜",
+          "star": 1,
+          "count": 76,
+          "avg_place": 2.46362852893805
+        },
+        {
+          "id": "DA_Viego19",
+          "name": "佛耶戈",
+          "star": 1,
+          "count": 73,
+          "avg_place": 4.194308690387659
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "star": 1,
+          "count": 65,
+          "avg_place": 3.5017902392037605
+        },
+        {
+          "id": "DA_Syndra19",
+          "name": "辛德拉",
+          "star": 1,
+          "count": 53,
+          "avg_place": 4.732461722588463
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 1,
+          "count": 52,
+          "avg_place": 2.6878988810059075
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉加斯",
+          "star": 2,
+          "count": 50,
+          "avg_place": 6.443644293555902
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "奎桑提",
+          "star": 1,
+          "count": 47,
+          "avg_place": 4.880776027723524
+        },
+        {
+          "id": "DA_Taliyah19",
+          "name": "塔莉垭",
+          "star": 1,
+          "count": 45,
+          "avg_place": 4.160787676942511
+        },
+        {
+          "id": "DA_Nidalee19",
+          "name": "奈德丽",
+          "star": 2,
+          "count": 44,
+          "avg_place": 2.0742950783104495
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "贾克斯",
+          "star": 1,
+          "count": 43,
+          "avg_place": 3.288311377407226
+        },
+        {
+          "id": "DA_Sona19",
+          "name": "娑娜",
+          "star": 2,
+          "count": 42,
+          "avg_place": 1.744444075493912
+        },
+        {
+          "id": "DA_Kayle19",
+          "name": "凯尔",
+          "star": 1,
+          "count": 41,
+          "avg_place": 4.2706763458890755
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "永恩",
+          "star": 1,
+          "count": 38,
+          "avg_place": 3.14371711334763
+        },
+        {
+          "id": "DA_Karthus19",
+          "name": "卡尔萨斯",
+          "star": 1,
+          "count": 36,
+          "avg_place": 4.223469179600611
+        },
+        {
+          "id": "DA_Camille19",
+          "name": "卡蜜尔",
+          "star": 2,
+          "count": 35,
+          "avg_place": 5.053686285548955
+        },
+        {
+          "id": "DA_Draven19",
+          "name": "德莱文",
+          "star": 3,
+          "count": 34,
+          "avg_place": 3.245557146273504
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "star": 2,
+          "count": 34,
+          "avg_place": 5.076756478438124
+        },
+        {
+          "id": "DA_Kayle19",
+          "name": "凯尔",
+          "star": 2,
+          "count": 33,
+          "avg_place": 2.8432728507368847
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 1,
+          "count": 33,
+          "avg_place": 3.916638307349548
+        },
+        {
+          "id": "DA_Kayn19",
+          "name": "凯隐",
+          "star": 1,
+          "count": 33,
+          "avg_place": 4.098118114036855
+        },
+        {
+          "id": "DA_Zoe19",
+          "name": "佐伊",
+          "star": 1,
+          "count": 33,
+          "avg_place": 5.298286098712908
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 1,
+          "count": 30,
+          "avg_place": 3.80148246820382
+        },
+        {
+          "id": "DA_Ashe19",
+          "name": "艾希",
+          "star": 1,
+          "count": 29,
+          "avg_place": 5.510477056246184
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅尔",
+          "star": 2,
+          "count": 29,
+          "avg_place": 3.506782892787239
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 2,
+          "count": 27,
+          "avg_place": 3.6860227412512745
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "瑟提",
+          "star": 1,
+          "count": 27,
+          "avg_place": 4.186945822357408
+        },
+        {
+          "id": "DA_Zeri19",
+          "name": "泽丽",
+          "star": 1,
+          "count": 27,
+          "avg_place": 4.022983647895941
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "star": 2,
+          "count": 24,
+          "avg_place": 3.1560669181048744
+        },
+        {
+          "id": "DA_Renekton19",
+          "name": "雷克顿",
+          "star": 2,
+          "count": 24,
+          "avg_place": 5.569391105128136
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 1,
+          "count": 23,
+          "avg_place": 3.3548743752251533
+        },
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "star": 1,
+          "count": 22,
+          "avg_place": 3.8996316019209454
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "star": 1,
+          "count": 21,
+          "avg_place": 3.4976848088914574
+        },
+        {
+          "id": "DA_Yuumi19",
+          "name": "悠米",
+          "star": 1,
+          "count": 19,
+          "avg_place": 3.1880230767087347
+        },
+        {
+          "id": "DA_Mordekaiser19",
+          "name": "莫德凯撒",
+          "star": 1,
+          "count": 16,
+          "avg_place": 3.422680397815374
+        },
+        {
+          "id": "DA_Ziggs19",
+          "name": "吉格斯",
+          "star": 1,
+          "count": 16,
+          "avg_place": 4.581283937639504
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "卢锡安",
+          "star": 1,
+          "count": 15,
+          "avg_place": 4.388278313081728
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "star": 3,
+          "count": 15,
+          "avg_place": 1
+        },
+        {
+          "id": "DA_Taliyah19",
+          "name": "塔莉垭",
+          "star": 2,
+          "count": 14,
+          "avg_place": 3.1413328707113135
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿木木",
+          "star": 1,
+          "count": 13,
+          "avg_place": 5.2982992467666685
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "盖伦",
+          "star": 2,
+          "count": 12,
+          "avg_place": 2.1054371221107733
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "star": 2,
+          "count": 12,
+          "avg_place": 3.2193856011791633
+        },
+        {
+          "id": "DA_Alistar19",
+          "name": "阿利斯塔",
+          "star": 2,
+          "count": 11,
+          "avg_place": 3.5657736777684867
+        }
+      ],
+      "traits": [
+        {
+          "id": "DA_Juggernaut19",
+          "name": "主宰",
+          "amount": 2,
+          "count": 53500,
+          "avg_place": 4.324672766897259
+        },
+        {
+          "id": "DA_OceanSong19",
+          "name": "海之歌",
+          "amount": 1,
+          "count": 50650,
+          "avg_place": 4.322073257809259
+        },
+        {
+          "id": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "amount": 1,
+          "count": 50297,
+          "avg_place": 4.2696129841206885
+        },
+        {
+          "id": "DA_Pentakill19",
+          "name": "五杀乐队",
+          "amount": 1,
+          "count": 47534,
+          "avg_place": 4.196910123159736
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 1,
+          "count": 43064,
+          "avg_place": 4.355756935148964
+        },
+        {
+          "id": "DA_TwistedFate19_UniqueTrait",
+          "name": "探戈",
+          "amount": 1,
+          "count": 36345,
+          "avg_place": 3.649068131478501
+        },
+        {
+          "id": "DA_Trickshot19",
+          "name": "花式射手",
+          "amount": 2,
+          "count": 26874,
+          "avg_place": 3.661909184297272
+        },
+        {
+          "id": "DA_Trickshot19",
+          "name": "花式射手",
+          "amount": 1,
+          "count": 21283,
+          "avg_place": 5.512901371209085
+        },
+        {
+          "id": "DA_Trickshot19",
+          "name": "花式射手",
+          "amount": 3,
+          "count": 6852,
+          "avg_place": 3.121160477777711
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 2,
+          "count": 6665,
+          "avg_place": 3.935532286106152
+        },
+        {
+          "id": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "amount": 1,
+          "count": 3608,
+          "avg_place": 4.035706398517103
+        },
+        {
+          "id": "DA_RnB19",
+          "name": "R&B",
+          "amount": 1,
+          "count": 3152,
+          "avg_place": 2.850950058238584
+        },
+        {
+          "id": "DA_Rell19_UniqueTrait",
+          "name": "节奏大师",
+          "amount": 1,
+          "count": 2928,
+          "avg_place": 2.7791756590775103
+        },
+        {
+          "id": "DA_Rakan19_UniqueTrait",
+          "name": "幻翎BOYS",
+          "amount": 1,
+          "count": 2365,
+          "avg_place": 2.5750084522726535
+        },
+        {
+          "id": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "amount": 2,
+          "count": 1855,
+          "avg_place": 4.25965141056203
+        },
+        {
+          "id": "DA_Juggernaut19",
+          "name": "主宰",
+          "amount": 3,
+          "count": 1240,
+          "avg_place": 3.1713232496659227
+        },
+        {
+          "id": "DA_Renegade19",
+          "name": "非主流",
+          "amount": 3,
+          "count": 684,
+          "avg_place": 3.6669504026647544
+        },
+        {
+          "id": "DA_Juggernaut19",
+          "name": "主宰",
+          "amount": 1,
+          "count": 443,
+          "avg_place": 6.141889278613263
+        },
+        {
+          "id": "DA_Heartsteel19",
+          "name": "心之钢",
+          "amount": 1,
+          "count": 407,
+          "avg_place": 4.350425709222232
+        },
+        {
+          "id": "DA_Nunu19_UniqueTrait",
+          "name": "迪斯科",
+          "amount": 1,
+          "count": 256,
+          "avg_place": 3.165537839904408
+        }
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-11T02:19:49+00:00"
+}

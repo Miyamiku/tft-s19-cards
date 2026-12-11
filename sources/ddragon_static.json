@@ -1,0 +1,1775 @@
+{
+ "source": "Riot Data Dragon",
+ "version": "16.24.1",
+ "cdn": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft",
+ "champions": [
+  {
+   "id": "DA_Elise19",
+   "name": "Elise",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Elise19_Splash.png"
+  },
+  {
+   "id": "DA_Gnar19",
+   "name": "Gnar",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Gnar19_Splash.png"
+  },
+  {
+   "id": "DA_Katarina19",
+   "name": "Katarina",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Katarina19_Splash.png"
+  },
+  {
+   "id": "DA_Kayn19",
+   "name": "Kayn",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Kayn19_Splash.png"
+  },
+  {
+   "id": "DA_Kennen19",
+   "name": "Kennen",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Kennen19_Splash.png"
+  },
+  {
+   "id": "DA_Kobuko19",
+   "name": "Kobuko",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Kobuko19_Splash.png"
+  },
+  {
+   "id": "DA_Lillia19",
+   "name": "Lillia",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Lillia19_Splash.png"
+  },
+  {
+   "id": "DA_Neeko19",
+   "name": "Neeko",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Neeko19_Splash.png"
+  },
+  {
+   "id": "DA_Olaf19",
+   "name": "Olaf",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Olaf19_Splash.png"
+  },
+  {
+   "id": "DA_Sett19",
+   "name": "Sett",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Sett19_Splash.png"
+  },
+  {
+   "id": "DA_Taric19",
+   "name": "Taric",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Taric19_Splash.png"
+  },
+  {
+   "id": "DA_Varus19",
+   "name": "Varus",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Varus19_Splash.png"
+  },
+  {
+   "id": "DA_Yunara19",
+   "name": "Yunara",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Yunara19_Splash.png"
+  },
+  {
+   "id": "DA_Ziggs19",
+   "name": "Ziggs",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Ziggs19_Splash.png"
+  },
+  {
+   "id": "DA_Zoe19",
+   "name": "Zoe",
+   "cost": 1,
+   "tier": 1,
+   "icon": "DA_Zoe19_Splash.png"
+  },
+  {
+   "id": "DA_Annie19",
+   "name": "Annie",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Annie19_Splash.png"
+  },
+  {
+   "id": "DA_Ashe19",
+   "name": "Ashe",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Ashe19_Splash.png"
+  },
+  {
+   "id": "DA_Camille19",
+   "name": "Camille",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Camille19_Splash.png"
+  },
+  {
+   "id": "DA_Ezreal19",
+   "name": "Ezreal",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Ezreal19_Splash.png"
+  },
+  {
+   "id": "DA_Gragas19",
+   "name": "Gragas",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Gragas19_Splash.png"
+  },
+  {
+   "id": "DA_Illaoi19",
+   "name": "Illaoi",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Illaoi19_Splash.png"
+  },
+  {
+   "id": "DA_Jax19",
+   "name": "Jax",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Jax19_Splash.png"
+  },
+  {
+   "id": "DA_Karthus19",
+   "name": "Karthus",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Karthus19_Splash.png"
+  },
+  {
+   "id": "DA_Lucian19",
+   "name": "Lucian",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Lucian19_Splash.png"
+  },
+  {
+   "id": "DA_Lulu19",
+   "name": "Lulu",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Lulu19_Splash.png"
+  },
+  {
+   "id": "DA_Lux19",
+   "name": "Lux",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Lux19_Splash.png"
+  },
+  {
+   "id": "DA_Nasus19",
+   "name": "Nasus",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Nasus19_Splash.png"
+  },
+  {
+   "id": "DA_Qiyana19",
+   "name": "Qiyana",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Qiyana19_Splash.png"
+  },
+  {
+   "id": "DA_RenataGlasc19",
+   "name": "Renata Glasc",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_RenataGlasc19_Splash.png"
+  },
+  {
+   "id": "DA_Renekton19",
+   "name": "Renekton",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Renekton19_Splash.png"
+  },
+  {
+   "id": "DA_Samira19",
+   "name": "Samira",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Samira19_Splash.png"
+  },
+  {
+   "id": "DA_Seraphine19_Indie",
+   "name": "Seraphine",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Seraphine19_Indie_Splash.png"
+  },
+  {
+   "id": "DA_Tristana19",
+   "name": "Tristana",
+   "cost": 2,
+   "tier": 2,
+   "icon": "DA_Tristana19_Splash.png"
+  },
+  {
+   "id": "DA_Amumu19",
+   "name": "Amumu",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Amumu19_Splash.png"
+  },
+  {
+   "id": "DA_Bard19",
+   "name": "Bard",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Bard19_Splash.png"
+  },
+  {
+   "id": "DA_Braum19",
+   "name": "Braum",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Braum19_Splash.png"
+  },
+  {
+   "id": "DA_Briar19",
+   "name": "Briar",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Briar19_Splash.png"
+  },
+  {
+   "id": "DA_Draven19",
+   "name": "Draven",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Draven19_Splash.png"
+  },
+  {
+   "id": "DA_Ekko19",
+   "name": "Ekko",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Ekko19_Splash.png"
+  },
+  {
+   "id": "DA_Evelynn19",
+   "name": "Evelynn",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Evelynn19_Splash.png"
+  },
+  {
+   "id": "DA_Galio19",
+   "name": "Galio",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Galio19_Splash.png"
+  },
+  {
+   "id": "DA_KSante19",
+   "name": "K'Sante",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_KSante19_Splash.png"
+  },
+  {
+   "id": "DA_Kaisa19",
+   "name": "Kai'Sa",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Kaisa19_Splash.png"
+  },
+  {
+   "id": "DA_Malzahar19",
+   "name": "Malzahar",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Malzahar19_Splash.png"
+  },
+  {
+   "id": "DA_Senna19",
+   "name": "Senna",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Senna19_Splash.png"
+  },
+  {
+   "id": "DA_Swain19",
+   "name": "Swain",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Swain19_Splash.png"
+  },
+  {
+   "id": "DA_Syndra19",
+   "name": "Syndra",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Syndra19_Splash.png"
+  },
+  {
+   "id": "DA_Tibbers19",
+   "name": "Tibbers",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Tibbers19_Splash.png"
+  },
+  {
+   "id": "DA_Viego19",
+   "name": "Viego",
+   "cost": 3,
+   "tier": 3,
+   "icon": "DA_Viego19_Splash.png"
+  },
+  {
+   "id": "DA_19_Ahri",
+   "name": "Ahri",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_19_Ahri_Splash.png"
+  },
+  {
+   "id": "DA_Alistar19",
+   "name": "Alistar",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Alistar19_Splash.png"
+  },
+  {
+   "id": "DA_Alune19",
+   "name": "Alune",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Alune19_Splash.png"
+  },
+  {
+   "id": "DA_Aurora19",
+   "name": "Aurora",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Aurora19_Splash.png"
+  },
+  {
+   "id": "DA_Garen19",
+   "name": "Garen",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Garen19_Splash.png"
+  },
+  {
+   "id": "DA_Graves19",
+   "name": "Graves",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Graves19_Splash.png"
+  },
+  {
+   "id": "DA_Jhin19",
+   "name": "Jhin",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Jhin19_Splash.png"
+  },
+  {
+   "id": "DA_Jinx19",
+   "name": "Jinx",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Jinx19_Splash.png"
+  },
+  {
+   "id": "DA_Kayle19",
+   "name": "Kayle",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Kayle19_Splash.png"
+  },
+  {
+   "id": "DA_Leona19",
+   "name": "Leona",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Leona19_Splash.png"
+  },
+  {
+   "id": "DA_Locke19",
+   "name": "Locke",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Locke19_Splash.png"
+  },
+  {
+   "id": "DA_Mel19",
+   "name": "Mel",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Mel19_Splash.png"
+  },
+  {
+   "id": "DA_Shyvana19",
+   "name": "Shyvana",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Shyvana19_Splash.png"
+  },
+  {
+   "id": "DA_Thresh19",
+   "name": "Thresh",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Thresh19_Splash.png"
+  },
+  {
+   "id": "DA_Vayne19",
+   "name": "Vayne",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Vayne19_Splash.png"
+  },
+  {
+   "id": "DA_Wukong19",
+   "name": "Wukong",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Wukong19_Splash.png"
+  },
+  {
+   "id": "DA_Xayah19",
+   "name": "Xayah",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Xayah19_Splash.png"
+  },
+  {
+   "id": "DA_Yasuo19",
+   "name": "Yasuo",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Yasuo19_Splash.png"
+  },
+  {
+   "id": "DA_Yone19",
+   "name": "Yone",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Yone19_Splash.png"
+  },
+  {
+   "id": "DA_Yorick19",
+   "name": "Yorick",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Yorick19_Splash.png"
+  },
+  {
+   "id": "DA_Yuumi19",
+   "name": "Yuumi",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Yuumi19_Splash.png"
+  },
+  {
+   "id": "DA_Zac19",
+   "name": "Zac",
+   "cost": 4,
+   "tier": 4,
+   "icon": "DA_Zac19_Splash.png"
+  },
+  {
+   "id": "DA_Akali_TrueDamage19",
+   "name": "Akali",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Akali_TrueDamage19_Splash.png"
+  },
+  {
+   "id": "DA_AkaliKDA19",
+   "name": "Akali",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_AkaliKDA19_Splash.png"
+  },
+  {
+   "id": "DA_Aphelios19",
+   "name": "Aphelios",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Aphelios19_Splash.png"
+  },
+  {
+   "id": "DA_DrMundo19",
+   "name": "Dr. Mundo",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_DrMundo19_Splash.png"
+  },
+  {
+   "id": "DA_Gwen19",
+   "name": "Gwen",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Gwen19_Splash.png"
+  },
+  {
+   "id": "DA_Janna19",
+   "name": "Janna",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Janna19_Splash.png"
+  },
+  {
+   "id": "DA_LeeSin19",
+   "name": "Lee Sin",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_LeeSin19_Splash.png"
+  },
+  {
+   "id": "DA_MissFortune19",
+   "name": "Miss Fortune",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_MissFortune19_Splash.png"
+  },
+  {
+   "id": "DA_Mordekaiser19",
+   "name": "Mordekaiser",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Mordekaiser19_Splash.png"
+  },
+  {
+   "id": "DA_Nidalee19",
+   "name": "Nidalee",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Nidalee19_Splash.png"
+  },
+  {
+   "id": "DA_Nunu19",
+   "name": "Nunu & Willump",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Nunu19_Splash.png"
+  },
+  {
+   "id": "DA_Pyke19",
+   "name": "Pyke",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Pyke19_Splash.png"
+  },
+  {
+   "id": "DA_Rell19",
+   "name": "Rell",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Rell19_Splash.png"
+  },
+  {
+   "id": "DA_Taliyah19",
+   "name": "Taliyah",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Taliyah19_Splash.png"
+  },
+  {
+   "id": "DA_Teemo19",
+   "name": "Teemo",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Teemo19_Splash.png"
+  },
+  {
+   "id": "DA_TwistedFate19",
+   "name": "Twisted Fate",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_TwistedFate19_Splash.png"
+  },
+  {
+   "id": "DA_Vi19",
+   "name": "Vi",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Vi19_Splash.png"
+  },
+  {
+   "id": "DA_Vladimir19",
+   "name": "Vladimir",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Vladimir19_Splash.png"
+  },
+  {
+   "id": "DA_Zeri19",
+   "name": "Zeri",
+   "cost": 5,
+   "tier": 5,
+   "icon": "DA_Zeri19_Splash.png"
+  },
+  {
+   "id": "DA_BaronNashor19",
+   "name": "Baron Nashor",
+   "cost": 7,
+   "tier": 5,
+   "icon": "DA_BaronNashor19_Splash.png"
+  },
+  {
+   "id": "DA_Rakan19",
+   "name": "Rakan",
+   "cost": 7,
+   "tier": 5,
+   "icon": "DA_Rakan19_Splash.png"
+  },
+  {
+   "id": "DA_Smeech19",
+   "name": "Smeech",
+   "cost": 7,
+   "tier": 5,
+   "icon": "DA_Smeech19_Splash.png"
+  },
+  {
+   "id": "DA_Sona19",
+   "name": "Sona",
+   "cost": 7,
+   "tier": 5,
+   "icon": "DA_Sona19_Splash.png"
+  }
+ ],
+ "items": [
+  {
+   "id": "DA_AdaptiveHelm",
+   "name": "Adaptive Helm",
+   "icon": "DA_AdaptiveHelm.png"
+  },
+  {
+   "id": "DA_Artifact_AegisOfDawn",
+   "name": "Aegis of Dawn",
+   "icon": "DA_Artifact_AegisOfDawn.png"
+  },
+  {
+   "id": "DA_Artifact_AegisOfDusk",
+   "name": "Aegis of Dusk",
+   "icon": "DA_Artifact_AegisOfDusk.png"
+  },
+  {
+   "id": "DA_Arcanist19_Emblem",
+   "name": "Arcanist Emblem",
+   "icon": "DA_Arcanist19_Emblem.png"
+  },
+  {
+   "id": "DA_ArchangelsStaff",
+   "name": "Archangel's Staff",
+   "icon": "DA_ArchangelsStaff.png"
+  },
+  {
+   "id": "DA_Component_BFSword",
+   "name": "B.F. Sword",
+   "icon": "DA_Component_BFSword.png"
+  },
+  {
+   "id": "DA_Bard19_UniqueItem",
+   "name": "Bard's Horn of the Traveler",
+   "icon": "DA_Bard19_UniqueItem.png"
+  },
+  {
+   "id": "DA_Oceansong19_Emblem",
+   "name": "Beach Pop Emblem",
+   "icon": "DA_Oceansong19_Emblem.png"
+  },
+  {
+   "id": "DA_Artifact_BlightingJewel",
+   "name": "Blighting Jewel",
+   "icon": "DA_Artifact_BlightingJewel.png"
+  },
+  {
+   "id": "DA_Bloodthirster",
+   "name": "Bloodthirster",
+   "icon": "DA_Bloodthirster.png"
+  },
+  {
+   "id": "DA_BlueBuff",
+   "name": "Blue Buff",
+   "icon": "DA_BlueBuff.png"
+  },
+  {
+   "id": "DA_Bodyguard19_Emblem",
+   "name": "Bodyguard Emblem",
+   "icon": "DA_Bodyguard19_Emblem.png"
+  },
+  {
+   "id": "DA_BrambleVest",
+   "name": "Bramble Vest",
+   "icon": "DA_BrambleVest.png"
+  },
+  {
+   "id": "DA_Artifact_CappaJuice",
+   "name": "Cappa Juice",
+   "icon": "DA_Artifact_CappaJuice.png"
+  },
+  {
+   "id": "DA_Component_ChainVest",
+   "name": "Chain Vest",
+   "icon": "DA_Component_ChainVest.png"
+  },
+  {
+   "id": "DA_ChaliceOfPower",
+   "name": "Chalice of Power",
+   "icon": "DA_ChaliceOfPower.png"
+  },
+  {
+   "id": "DA_Consumable_ChampionDuplicator",
+   "name": "Champion Duplicator",
+   "icon": "DA_Consumable_ChampionDuplicator.png"
+  },
+  {
+   "id": "DA_Choreographer19_Emblem",
+   "name": "Choreographer Emblem",
+   "icon": "DA_Choreographer19_Emblem.png"
+  },
+  {
+   "id": "DA_Virtuosos19_Emblem",
+   "name": "Classical Emblem",
+   "icon": "DA_Virtuosos19_Emblem.png"
+  },
+  {
+   "id": "DA_Crownguard",
+   "name": "Crownguard",
+   "icon": "DA_Crownguard.png"
+  },
+  {
+   "id": "DA_Artifact_Dawncore",
+   "name": "Dawncore",
+   "icon": "DA_Artifact_Dawncore.png"
+  },
+  {
+   "id": "DA_Artifact_DeathsDefiance",
+   "name": "Death's Defiance",
+   "icon": "DA_Artifact_DeathsDefiance.png"
+  },
+  {
+   "id": "DA_Deathblade",
+   "name": "Deathblade",
+   "icon": "DA_Deathblade.png"
+  },
+  {
+   "id": "DA_DragonsClaw",
+   "name": "Dragon's Claw",
+   "icon": "DA_DragonsClaw.png"
+  },
+  {
+   "id": "DA_EdgeOfNight",
+   "name": "Edge of Night",
+   "icon": "DA_EdgeOfNight.png"
+  },
+  {
+   "id": "DA_IonicSpark19_GreaterEncore",
+   "name": "Encore",
+   "icon": "DA_IonicSpark19_GreaterEncore.png"
+  },
+  {
+   "id": "DA_IonicSpark19_SmallASConsumable",
+   "name": "Energetic Charm",
+   "icon": "DA_IonicSpark19_SmallASConsumable.png"
+  },
+  {
+   "id": "DA_Artifact_EternalPact",
+   "name": "Eternal Pact",
+   "icon": "DA_Artifact_EternalPact.png"
+  },
+  {
+   "id": "DA_Evenshroud",
+   "name": "Evenshroud",
+   "icon": "DA_Evenshroud.png"
+  },
+  {
+   "id": "DA_IonicSpark19_SmallADConsumable",
+   "name": "Fearless Charm",
+   "icon": "DA_IonicSpark19_SmallADConsumable.png"
+  },
+  {
+   "id": "DA_Artifact_Fishbones",
+   "name": "Fishbones",
+   "icon": "DA_Artifact_Fishbones.png"
+  },
+  {
+   "id": "DA_Artifact_NavoriFlickerblade",
+   "name": "Flickerblades",
+   "icon": "DA_Artifact_NavoriFlickerblade.png"
+  },
+  {
+   "id": "DA_Artifact_ForbiddenIdol",
+   "name": "Forbidden Idol",
+   "icon": "DA_Artifact_ForbiddenIdol.png"
+  },
+  {
+   "id": "DA_Frontman19_Emblem",
+   "name": "Frontman Emblem",
+   "icon": "DA_Frontman19_Emblem.png"
+  },
+  {
+   "id": "DA_Component_FryingPan",
+   "name": "Frying Pan",
+   "icon": "DA_Component_FryingPan.png"
+  },
+  {
+   "id": "DA_Artifact_GamblersBlade",
+   "name": "Gambler's Blade",
+   "icon": "DA_Artifact_GamblersBlade.png"
+  },
+  {
+   "id": "DA_GargoyleStoneplate",
+   "name": "Gargoyle Stoneplate",
+   "icon": "DA_GargoyleStoneplate.png"
+  },
+  {
+   "id": "DA_GiantSlayer",
+   "name": "Giant Slayer",
+   "icon": "DA_GiantSlayer.png"
+  },
+  {
+   "id": "DA_Component_GiantsBelt",
+   "name": "Giant's Belt",
+   "icon": "DA_Component_GiantsBelt.png"
+  },
+  {
+   "id": "DA_Artifact_GoldCollector",
+   "name": "Gold Collector",
+   "icon": "DA_Artifact_GoldCollector.png"
+  },
+  {
+   "id": "DA_Consumable_GoldenItemRemover",
+   "name": "Golden Item Remover",
+   "icon": "DA_Consumable_GoldenItemRemover.png"
+  },
+  {
+   "id": "DA_GuinsoosRageblade",
+   "name": "Guinsoo's Rageblade",
+   "icon": "DA_GuinsoosRageblade.png"
+  },
+  {
+   "id": "DA_HandOfJustice",
+   "name": "Hand Of Justice",
+   "icon": "DA_HandOfJustice.png"
+  },
+  {
+   "id": "DA_Heartsteel19_Emblem",
+   "name": "Heartsteel Emblem",
+   "icon": "DA_Heartsteel19_Emblem.png"
+  },
+  {
+   "id": "DA_Heartsteel19_PrismaticQuestItem",
+   "name": "Heartsteel Prismatic Quest",
+   "icon": "DA_Heartsteel19_PrismaticQuestItem.png"
+  },
+  {
+   "id": "DA_Artifact_HellfireHatchet",
+   "name": "Hellfire Hatchet",
+   "icon": "DA_Artifact_HellfireHatchet.png"
+  },
+  {
+   "id": "DA_HextechGunblade",
+   "name": "Hextech Gunblade",
+   "icon": "DA_HextechGunblade.png"
+  },
+  {
+   "id": "DA_Hitmaker19_Emblem",
+   "name": "Hitmaker Emblem",
+   "icon": "DA_Hitmaker19_Emblem.png"
+  },
+  {
+   "id": "DA_Artifact_HorizonFocus",
+   "name": "Horizon Focus",
+   "icon": "DA_Artifact_HorizonFocus.png"
+  },
+  {
+   "id": "DA_Artifact_Hullcrusher",
+   "name": "Hullcrusher",
+   "icon": "DA_Artifact_Hullcrusher.png"
+  },
+  {
+   "id": "DA_IllBeats19_Emblem",
+   "name": "IllBeats Emblem",
+   "icon": "DA_IllBeats19_Emblem.png"
+  },
+  {
+   "id": "DA_InfinityEdge",
+   "name": "Infinity Edge",
+   "icon": "DA_InfinityEdge.png"
+  },
+  {
+   "id": "DA_Artifact_InfinityForce",
+   "name": "Infinity Force",
+   "icon": "DA_Artifact_InfinityForce.png"
+  },
+  {
+   "id": "DA_IonicSpark",
+   "name": "Ionic Spark",
+   "icon": "DA_IonicSpark.png"
+  },
+  {
+   "id": "DA_IonicSpark19_Emblem",
+   "name": "Ionic Spark Emblem",
+   "icon": "DA_IonicSpark19_Emblem.png"
+  },
+  {
+   "id": "DA_IonicSpark19_PrismaticQuestItem",
+   "name": "Ionic Spark Prismatic Quest",
+   "icon": "DA_IonicSpark19_PrismaticQuestItem.png"
+  },
+  {
+   "id": "DA_Consumable_ItemRemover",
+   "name": "Item Remover",
+   "icon": "DA_Consumable_ItemRemover.png"
+  },
+  {
+   "id": "DA_Jazz19_Emblem",
+   "name": "Jazz Emblem",
+   "icon": "DA_Jazz19_Emblem.png"
+  },
+  {
+   "id": "DA_JeweledGauntlet",
+   "name": "Jeweled Gauntlet",
+   "icon": "DA_JeweledGauntlet.png"
+  },
+  {
+   "id": "DA_IonicSpark19_SmallHPConsumable",
+   "name": "Joyous Charm",
+   "icon": "DA_IonicSpark19_SmallHPConsumable.png"
+  },
+  {
+   "id": "DA_Juggernaut19_Emblem",
+   "name": "Juggernaut Emblem",
+   "icon": "DA_Juggernaut19_Emblem.png"
+  },
+  {
+   "id": "DA_KDA19_Emblem",
+   "name": "K/DA Emblem",
+   "icon": "DA_KDA19_Emblem.png"
+  },
+  {
+   "id": "DA_KDA19_PrismaticQuestItem",
+   "name": "KDA Prismatic Quest",
+   "icon": "DA_KDA19_PrismaticQuestItem.png"
+  },
+  {
+   "id": "DA_KrakensFury",
+   "name": "Kraken's Fury",
+   "icon": "DA_KrakensFury.png"
+  },
+  {
+   "id": "DA_IonicSpark19_LargeAPConsumable",
+   "name": "Large Hex Mix",
+   "icon": "DA_IonicSpark19_LargeAPConsumable.png"
+  },
+  {
+   "id": "DA_IonicSpark19_LargeCritConsumable",
+   "name": "Large Purritos Bag",
+   "icon": "DA_IonicSpark19_LargeCritConsumable.png"
+  },
+  {
+   "id": "DA_IonicSpark19_LargeHPConsumable",
+   "name": "Large SHREDDED Celery",
+   "icon": "DA_IonicSpark19_LargeHPConsumable.png"
+  },
+  {
+   "id": "DA_IonicSpark19_LargeASConsumable",
+   "name": "Large Shark Chips",
+   "icon": "DA_IonicSpark19_LargeASConsumable.png"
+  },
+  {
+   "id": "DA_LastWhisper",
+   "name": "Last Whisper",
+   "icon": "DA_LastWhisper.png"
+  },
+  {
+   "id": "DA_Consumable_LesserChampionDuplicator",
+   "name": "Lesser Champion Duplicator",
+   "icon": "DA_Consumable_LesserChampionDuplicator.png"
+  },
+  {
+   "id": "DA_Artifact_LichBane",
+   "name": "Lich Bane",
+   "icon": "DA_Artifact_LichBane.png"
+  },
+  {
+   "id": "DA_Artifact_LightshieldCrest",
+   "name": "Lightshield Crest",
+   "icon": "DA_Artifact_LightshieldCrest.png"
+  },
+  {
+   "id": "DA_IonicSpark19_SmallCritConsumable",
+   "name": "Lucky Charm",
+   "icon": "DA_IonicSpark19_SmallCritConsumable.png"
+  },
+  {
+   "id": "DA_LuckyItemChest",
+   "name": "Lucky Item Chest",
+   "icon": "DA_LuckyItemChest.png"
+  },
+  {
+   "id": "DA_Artifact_LudensTempest",
+   "name": "Luden's Tempest",
+   "icon": "DA_Artifact_LudensTempest.png"
+  },
+  {
+   "id": "DA_Manager19_Emblem",
+   "name": "Manager Emblem",
+   "icon": "DA_Manager19_Emblem.png"
+  },
+  {
+   "id": "DA_Artifact_Manazane",
+   "name": "Manazane",
+   "icon": "DA_Artifact_Manazane.png"
+  },
+  {
+   "id": "DA_MasterworkUpgrade",
+   "name": "Masterwork Upgrade",
+   "icon": "DA_MasterworkUpgrade.png"
+  },
+  {
+   "id": "DA_Artifact_Mittens",
+   "name": "Mittens",
+   "icon": "DA_Artifact_Mittens.png"
+  },
+  {
+   "id": "DA_Artifact_MogulsMail",
+   "name": "Mogul's Mail",
+   "icon": "DA_Artifact_MogulsMail.png"
+  },
+  {
+   "id": "DA_Morellonomicon",
+   "name": "Morellonomicon",
+   "icon": "DA_Morellonomicon.png"
+  },
+  {
+   "id": "DA_NashorsTooth",
+   "name": "Nashor's Tooth",
+   "icon": "DA_NashorsTooth.png"
+  },
+  {
+   "id": "DA_Component_NeedlesslyLargeRod",
+   "name": "Needlessly Large Rod",
+   "icon": "DA_Component_NeedlesslyLargeRod.png"
+  },
+  {
+   "id": "DA_Component_NegatronCloak",
+   "name": "Negatron Cloak",
+   "icon": "DA_Component_NegatronCloak.png"
+  },
+  {
+   "id": "DA_IonicSpark19_SmallAPConsumable",
+   "name": "Passion Charm",
+   "icon": "DA_IonicSpark19_SmallAPConsumable.png"
+  },
+  {
+   "id": "DA_Pentakill19_Emblem",
+   "name": "Pentakill Emblem",
+   "icon": "DA_Pentakill19_Emblem.png"
+  },
+  {
+   "id": "DA_Pentakill19_PrismaticQuestItem",
+   "name": "Pentakill Prismatic Quest",
+   "icon": "DA_Pentakill19_PrismaticQuestItem.png"
+  },
+  {
+   "id": "DA_CrownguardRadiant",
+   "name": "Prismatic Crownguard",
+   "icon": "DA_CrownguardRadiant.png"
+  },
+  {
+   "id": "TFT_Emblem_CHANGEME",
+   "name": "Prodigy Emblem",
+   "icon": "TFT_Emblem_CHANGEME.png"
+  },
+  {
+   "id": "DA_ProtectorsVow",
+   "name": "Protector's Vow",
+   "icon": "DA_ProtectorsVow.png"
+  },
+  {
+   "id": "DA_Quicksilver",
+   "name": "Quicksilver",
+   "icon": "DA_Quicksilver.png"
+  },
+  {
+   "id": "DA_RabadonsDeathcap",
+   "name": "Rabadon's Deathcap",
+   "icon": "DA_RabadonsDeathcap.png"
+  },
+  {
+   "id": "DA_AdaptiveHelm_Radiant",
+   "name": "Radiant Adaptive Helm",
+   "icon": "DA_AdaptiveHelm_Radiant.png"
+  },
+  {
+   "id": "DA_ArchangelsStaffRadiant",
+   "name": "Radiant Archangel's Staff",
+   "icon": "DA_ArchangelsStaffRadiant.png"
+  },
+  {
+   "id": "DA_BloodthirsterRadiant",
+   "name": "Radiant Bloodthirster",
+   "icon": "DA_BloodthirsterRadiant.png"
+  },
+  {
+   "id": "DA_BlueBuffRadiant",
+   "name": "Radiant Blue Buff",
+   "icon": "DA_BlueBuffRadiant.png"
+  },
+  {
+   "id": "DA_BrambleVestRadiant",
+   "name": "Radiant Bramble Vest",
+   "icon": "DA_BrambleVestRadiant.png"
+  },
+  {
+   "id": "DA_DeathbladeRadiant",
+   "name": "Radiant Deathblade",
+   "icon": "DA_DeathbladeRadiant.png"
+  },
+  {
+   "id": "DA_DragonsClawRadiant",
+   "name": "Radiant Dragon's Claw",
+   "icon": "DA_DragonsClawRadiant.png"
+  },
+  {
+   "id": "DA_EdgeOfNightRadiant",
+   "name": "Radiant Edge of Night",
+   "icon": "DA_EdgeOfNightRadiant.png"
+  },
+  {
+   "id": "DA_EvenshroudRadiant",
+   "name": "Radiant Evenshroud",
+   "icon": "DA_EvenshroudRadiant.png"
+  },
+  {
+   "id": "DA_GargoyleStoneplate_Radiant",
+   "name": "Radiant Gargoyle Stoneplate",
+   "icon": "DA_GargoyleStoneplate_Radiant.png"
+  },
+  {
+   "id": "DA_GiantSlayer_Radiant",
+   "name": "Radiant Giant Slayer",
+   "icon": "DA_GiantSlayer_Radiant.png"
+  },
+  {
+   "id": "DA_GuinsoosRagebladeRadiant",
+   "name": "Radiant Guinsoo's Rageblade",
+   "icon": "DA_GuinsoosRagebladeRadiant.png"
+  },
+  {
+   "id": "DA_HandOfJusticeRadiant",
+   "name": "Radiant Hand of Justice",
+   "icon": "DA_HandOfJusticeRadiant.png"
+  },
+  {
+   "id": "DA_HextechGunbladeRadiant",
+   "name": "Radiant Hextech Gunblade",
+   "icon": "DA_HextechGunbladeRadiant.png"
+  },
+  {
+   "id": "DA_InfinityEdgeRadiant",
+   "name": "Radiant Infinity Edge",
+   "icon": "DA_InfinityEdgeRadiant.png"
+  },
+  {
+   "id": "DA_IonicSparkRadiant",
+   "name": "Radiant Ionic Spark",
+   "icon": "DA_IonicSparkRadiant.png"
+  },
+  {
+   "id": "DA_JeweledGauntletRadiant",
+   "name": "Radiant Jeweled Gauntlet",
+   "icon": "DA_JeweledGauntletRadiant.png"
+  },
+  {
+   "id": "DA_KrakensFury_Radiant",
+   "name": "Radiant Kraken's Fury",
+   "icon": "DA_KrakensFury_Radiant.png"
+  },
+  {
+   "id": "DA_LastWhisperRadiant",
+   "name": "Radiant Last Whisper",
+   "icon": "DA_LastWhisperRadiant.png"
+  },
+  {
+   "id": "DA_RadiantLuckyItemChest",
+   "name": "Radiant Lucky Item Chest",
+   "icon": "DA_RadiantLuckyItemChest.png"
+  },
+  {
+   "id": "DA_MorellonomiconRadiant",
+   "name": "Radiant Morellonomicon",
+   "icon": "DA_MorellonomiconRadiant.png"
+  },
+  {
+   "id": "DA_NashorsToothRadiant",
+   "name": "Radiant Nashor's Tooth",
+   "icon": "DA_NashorsToothRadiant.png"
+  },
+  {
+   "id": "DA_ProtectorsVowRadiant",
+   "name": "Radiant Protector's Vow",
+   "icon": "DA_ProtectorsVowRadiant.png"
+  },
+  {
+   "id": "DA_QuicksilverRadiant",
+   "name": "Radiant Quicksilver",
+   "icon": "DA_QuicksilverRadiant.png"
+  },
+  {
+   "id": "DA_RabadonsDeathcap_Radiant",
+   "name": "Radiant Rabadon's Deathcap",
+   "icon": "DA_RabadonsDeathcap_Radiant.png"
+  },
+  {
+   "id": "DA_RedBuffRadiant",
+   "name": "Radiant Red Buff",
+   "icon": "DA_RedBuffRadiant.png"
+  },
+  {
+   "id": "DA_SpearOfShojinRadiant",
+   "name": "Radiant Spear of Shojin",
+   "icon": "DA_SpearOfShojinRadiant.png"
+  },
+  {
+   "id": "DA_SpiritVisage_Radiant",
+   "name": "Radiant Spirit Visage",
+   "icon": "DA_SpiritVisage_Radiant.png"
+  },
+  {
+   "id": "DA_SteadfastHeartRadiant",
+   "name": "Radiant Steadfast Heart",
+   "icon": "DA_SteadfastHeartRadiant.png"
+  },
+  {
+   "id": "DA_SteraksGageRadiant",
+   "name": "Radiant Sterak's Gage",
+   "icon": "DA_SteraksGageRadiant.png"
+  },
+  {
+   "id": "DA_StrikersFlailRadiant",
+   "name": "Radiant Striker's Flail",
+   "icon": "DA_StrikersFlailRadiant.png"
+  },
+  {
+   "id": "DA_SunfireCape_Radiant",
+   "name": "Radiant Sunfire Cape",
+   "icon": "DA_SunfireCape_Radiant.png"
+  },
+  {
+   "id": "DA_ThiefsGlovesRadiant",
+   "name": "Radiant Thief's Gloves",
+   "icon": "DA_ThiefsGlovesRadiant.png"
+  },
+  {
+   "id": "DA_TitansResolve_Radiant",
+   "name": "Radiant Titan's Resolve",
+   "icon": "DA_TitansResolve_Radiant.png"
+  },
+  {
+   "id": "DA_VoidStaffRadiant",
+   "name": "Radiant Void Staff",
+   "icon": "DA_VoidStaffRadiant.png"
+  },
+  {
+   "id": "DA_WarmogsArmorRadiant",
+   "name": "Radiant Warmog's Armor",
+   "icon": "DA_WarmogsArmorRadiant.png"
+  },
+  {
+   "id": "DA_RanduinsOmen",
+   "name": "Randuin's Omen",
+   "icon": "DA_RanduinsOmen.png"
+  },
+  {
+   "id": "DA_Artifact_RapidFireCannon",
+   "name": "Rapid Firecannon",
+   "icon": "DA_Artifact_RapidFireCannon.png"
+  },
+  {
+   "id": "DA_Component_RecurveBow",
+   "name": "Recurve Bow",
+   "icon": "DA_Component_RecurveBow.png"
+  },
+  {
+   "id": "DA_RedBuff",
+   "name": "Red Buff",
+   "icon": "DA_RedBuff.png"
+  },
+  {
+   "id": "DA_Reforger",
+   "name": "Reforger",
+   "icon": "DA_Reforger.png"
+  },
+  {
+   "id": "DA_Renegade19_Emblem",
+   "name": "Renegade Emblem",
+   "icon": "DA_Renegade19_Emblem.png"
+  },
+  {
+   "id": "DA_DemonVision19_Emblem",
+   "name": "Rock Emblem",
+   "icon": "DA_DemonVision19_Emblem.png"
+  },
+  {
+   "id": "DA_ScissorSalvager",
+   "name": "Salvager",
+   "icon": "DA_ScissorSalvager.png"
+  },
+  {
+   "id": "DA_Heavenscale19_HeavenlyPrayer",
+   "name": "Scroll of Heavenly Prayer",
+   "icon": "DA_Heavenscale19_HeavenlyPrayer.png"
+  },
+  {
+   "id": "DA_Heavenscale19_DangerousItem",
+   "name": "Scroll of The Beast",
+   "icon": "DA_Heavenscale19_DangerousItem.png"
+  },
+  {
+   "id": "DA_Artifact_SeekersArmguard",
+   "name": "Seeker's Armguard",
+   "icon": "DA_Artifact_SeekersArmguard.png"
+  },
+  {
+   "id": "DA_Artifact_SilvermereDawn",
+   "name": "Silvermere Dawn",
+   "icon": "DA_Artifact_SilvermereDawn.png"
+  },
+  {
+   "id": "DA_Mosher19_Emblem",
+   "name": "Slayer Emblem",
+   "icon": "DA_Mosher19_Emblem.png"
+  },
+  {
+   "id": "DA_IonicSpark19_LesserEncore",
+   "name": "Small Encore",
+   "icon": "DA_IonicSpark19_LesserEncore.png"
+  },
+  {
+   "id": "DA_Component_SparringGloves",
+   "name": "Sparring Gloves",
+   "icon": "DA_Component_SparringGloves.png"
+  },
+  {
+   "id": "DA_Component_Spatula",
+   "name": "Spatula",
+   "icon": "DA_Component_Spatula.png"
+  },
+  {
+   "id": "DA_SpearOfShojin",
+   "name": "Spear of Shojin",
+   "icon": "DA_SpearOfShojin.png"
+  },
+  {
+   "id": "DA_SpiritVisage",
+   "name": "Spirit Visage",
+   "icon": "DA_SpiritVisage.png"
+  },
+  {
+   "id": "DA_Artifact_StatikkShiv",
+   "name": "Statikk Shiv",
+   "icon": "DA_Artifact_StatikkShiv.png"
+  },
+  {
+   "id": "DA_SteadfastHeart",
+   "name": "Steadfast Heart",
+   "icon": "DA_SteadfastHeart.png"
+  },
+  {
+   "id": "DA_SteraksGage",
+   "name": "Sterak's Gage",
+   "icon": "DA_SteraksGage.png"
+  },
+  {
+   "id": "DA_StrikersFlail",
+   "name": "Striker's Flail",
+   "icon": "DA_StrikersFlail.png"
+  },
+  {
+   "id": "DA_SunfireCape",
+   "name": "Sunfire Cape",
+   "icon": "DA_SunfireCape.png"
+  },
+  {
+   "id": "DA_Swiftstriker19_Emblem",
+   "name": "Swiftstriker Emblem",
+   "icon": "DA_Swiftstriker19_Emblem.png"
+  },
+  {
+   "id": "DA_TacticiansCape",
+   "name": "Tactician's Cape",
+   "icon": "DA_TacticiansCape.png"
+  },
+  {
+   "id": "DA_TacticiansCrown",
+   "name": "Tacticians Crown",
+   "icon": "DA_TacticiansCrown.png"
+  },
+  {
+   "id": "DA_TacticiansShield",
+   "name": "Tacticians Shield",
+   "icon": "DA_TacticiansShield.png"
+  },
+  {
+   "id": "DA_Item_Artifact_TalismanOfAscension",
+   "name": "Talisman of Ascension",
+   "icon": "DA_Item_Artifact_TalismanOfAscension.png"
+  },
+  {
+   "id": "DA_Component_TearOfTheGoddess",
+   "name": "Tear Of The Goddess",
+   "icon": "DA_Component_TearOfTheGoddess.png"
+  },
+  {
+   "id": "DA_Artifact_TheIndomitable",
+   "name": "The Indomitable",
+   "icon": "DA_Artifact_TheIndomitable.png"
+  },
+  {
+   "id": "DA_ThiefsGloves",
+   "name": "Thief's Gloves",
+   "icon": "DA_ThiefsGloves.png"
+  },
+  {
+   "id": "TFT_Consumable_ChampionDuplicator_I",
+   "name": "Tiny Champion Duplicator",
+   "icon": "TFT_Consumable_ChampionDuplicator_I.png"
+  },
+  {
+   "id": "DA_TitansResolve",
+   "name": "Titan's Resolve",
+   "icon": "DA_TitansResolve.png"
+  },
+  {
+   "id": "DA_Artifact_TitanicHydra",
+   "name": "Titanic Hydra",
+   "icon": "DA_Artifact_TitanicHydra.png"
+  },
+  {
+   "id": "DA_TrueDamage19_Emblem",
+   "name": "True Damage Emblem",
+   "icon": "DA_TrueDamage19_Emblem.png"
+  },
+  {
+   "id": "DA_TrueDamage19_PrismaticQuestItem",
+   "name": "True Damage Prismatic Quest",
+   "icon": "DA_TrueDamage19_PrismaticQuestItem.png"
+  },
+  {
+   "id": "DA_Artifact_VoidGauntlet",
+   "name": "Void Gauntlet",
+   "icon": "DA_Artifact_VoidGauntlet.png"
+  },
+  {
+   "id": "DA_VoidStaff",
+   "name": "Void Staff",
+   "icon": "DA_VoidStaff.png"
+  },
+  {
+   "id": "DA_WarmogsArmor",
+   "name": "Warmog's Armor",
+   "icon": "DA_WarmogsArmor.png"
+  },
+  {
+   "id": "DA_Artifact_WitsEnd",
+   "name": "Wit's End",
+   "icon": "DA_Artifact_WitsEnd.png"
+  },
+  {
+   "id": "DA_ZekesHerald",
+   "name": "Zeke's Herald",
+   "icon": "DA_ZekesHerald.png"
+  },
+  {
+   "id": "DA_Artifact_ZhonyasParadox",
+   "name": "Zhonya's Paradox",
+   "icon": "DA_Artifact_ZhonyasParadox.png"
+  },
+  {
+   "id": "DA_ZZRotPortal",
+   "name": "Zz'Rot Portal",
+   "icon": "DA_ZZRotPortal.png"
+  }
+ ],
+ "traits": [
+  {
+   "id": "DA_MissFortune19_UniqueTrait",
+   "name": "8-Bit",
+   "icon": "DA_MissFortune19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Arcanist19",
+   "name": "Arcanist",
+   "icon": "DA_Arcanist19.png"
+  },
+  {
+   "id": "DA_OceanSong19",
+   "name": "Beach Pop",
+   "icon": "DA_OceanSong19.png"
+  },
+  {
+   "id": "DA_Rell19_UniqueTrait",
+   "name": "Beat Master",
+   "icon": "DA_Rell19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Bodyguard19",
+   "name": "Bodyguard",
+   "icon": "DA_Bodyguard19.png"
+  },
+  {
+   "id": "DA_Rakan19_UniqueTrait",
+   "name": "Boy Band",
+   "icon": "DA_Rakan19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Choreographer19",
+   "name": "Choreographer",
+   "icon": "DA_Choreographer19.png"
+  },
+  {
+   "id": "DA_Virtuosos19",
+   "name": "Classical",
+   "icon": "DA_Virtuosos19.png"
+  },
+  {
+   "id": "DA_Collab19",
+   "name": "Collab",
+   "icon": "DA_Collab19.png"
+  },
+  {
+   "id": "DA_Malzahar19_UniqueTrait",
+   "name": "Composer",
+   "icon": "DA_Malzahar19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Alistar19_UniqueTrait",
+   "name": "Country",
+   "icon": "DA_Alistar19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Nunu19_UniqueTrait",
+   "name": "Disco",
+   "icon": "DA_Nunu19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_EDM19",
+   "name": "EDM",
+   "icon": "DA_EDM19.png"
+  },
+  {
+   "id": "DA_Amumu19_UniqueTrait",
+   "name": "Emo",
+   "icon": "DA_Amumu19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Encore19",
+   "name": "Encore",
+   "icon": "DA_Encore19.png"
+  },
+  {
+   "id": "DA_Akali_TrueDamage19_UniqueTrait",
+   "name": "Freestyle",
+   "icon": "DA_Akali_TrueDamage19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Frontman19",
+   "name": "Frontman",
+   "icon": "DA_Frontman19.png"
+  },
+  {
+   "id": "DA_Zeri19_UniqueTrait",
+   "name": "Goth",
+   "icon": "DA_Zeri19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Heavenscale19",
+   "name": "Gu Feng",
+   "icon": "DA_Heavenscale19.png"
+  },
+  {
+   "id": "DA_Heartsteel19",
+   "name": "Heartsteel",
+   "icon": "DA_Heartsteel19.png"
+  },
+  {
+   "id": "DA_Hitmaker19",
+   "name": "Hitmaker",
+   "icon": "DA_Hitmaker19.png"
+  },
+  {
+   "id": "DA_Teemo19_UniqueTrait",
+   "name": "Hype Man",
+   "icon": "DA_Teemo19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_GlitterBomb19",
+   "name": "Hyperpop",
+   "icon": "DA_GlitterBomb19.png"
+  },
+  {
+   "id": "DA_Illbeats19",
+   "name": "Illbeats",
+   "icon": "DA_Illbeats19.png"
+  },
+  {
+   "id": "DA_Seraphine19_IndieTrait",
+   "name": "Indie",
+   "icon": "DA_Seraphine19_IndieTrait.png"
+  },
+  {
+   "id": "DA_IonicSpark19",
+   "name": "Ionic Spark",
+   "icon": "DA_IonicSpark19.png"
+  },
+  {
+   "id": "DA_Jazz19",
+   "name": "Jazz",
+   "icon": "DA_Jazz19.png"
+  },
+  {
+   "id": "DA_Juggernaut19",
+   "name": "Juggernaut",
+   "icon": "DA_Juggernaut19.png"
+  },
+  {
+   "id": "DA_KDA19",
+   "name": "K/DA",
+   "icon": "DA_KDA19.png"
+  },
+  {
+   "id": "DA_Manager19",
+   "name": "Manager",
+   "icon": "DA_Manager19.png"
+  },
+  {
+   "id": "DA_Nidalee19_UniqueTrait",
+   "name": "Mariachi",
+   "icon": "DA_Nidalee19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Gwen19_UniqueTrait",
+   "name": "Melodic Heart",
+   "icon": "DA_Gwen19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_MysticInstrument19",
+   "name": "Mystical Instrument",
+   "icon": "DA_MysticInstrument19.png"
+  },
+  {
+   "id": "DA_BaronNashor19_UniqueTrait",
+   "name": "One Monster Band",
+   "icon": "DA_BaronNashor19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Pentakill19",
+   "name": "Pentakill",
+   "icon": "DA_Pentakill19.png"
+  },
+  {
+   "id": "DA_Prodigy19",
+   "name": "Prodigy",
+   "icon": "DA_Prodigy19.png"
+  },
+  {
+   "id": "DA_Sona19_UniqueTrait",
+   "name": "Producer",
+   "icon": "DA_Sona19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_RnB19",
+   "name": "R&B",
+   "icon": "DA_RnB19.png"
+  },
+  {
+   "id": "DA_DrMundo19_UniqueTrait",
+   "name": "Record Mogul",
+   "icon": "DA_DrMundo19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Renegade19",
+   "name": "Renegade",
+   "icon": "DA_Renegade19.png"
+  },
+  {
+   "id": "DA_Seraphine19_RisingStarTrait",
+   "name": "Rising Star",
+   "icon": "DA_Seraphine19_RisingStarTrait.png"
+  },
+  {
+   "id": "DA_DemonVision19",
+   "name": "Rock",
+   "icon": "DA_DemonVision19.png"
+  },
+  {
+   "id": "DA_Mosher19",
+   "name": "Slayer",
+   "icon": "DA_Mosher19.png"
+  },
+  {
+   "id": "DA_Seraphine19_SuperstarTrait",
+   "name": "Superstar",
+   "icon": "DA_Seraphine19_SuperstarTrait.png"
+  },
+  {
+   "id": "DA_Swiftstriker19",
+   "name": "Swiftstriker",
+   "icon": "DA_Swiftstriker19.png"
+  },
+  {
+   "id": "DA_Garen19_UniqueTrait",
+   "name": "Synthwave",
+   "icon": "DA_Garen19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_TwistedFate19_UniqueTrait",
+   "name": "Tango",
+   "icon": "DA_TwistedFate19_UniqueTrait.png"
+  },
+  {
+   "id": "DA_Trickshot19",
+   "name": "Trickshot",
+   "icon": "DA_Trickshot19.png"
+  },
+  {
+   "id": "DA_TrueDamage19",
+   "name": "True Damage",
+   "icon": "DA_TrueDamage19.png"
+  },
+  {
+   "id": "DA_Janna19_UniqueTrait",
+   "name": "Windblessed",
+   "icon": "DA_Janna19_UniqueTrait.png"
+  }
+ ],
+ "augments": []
+}

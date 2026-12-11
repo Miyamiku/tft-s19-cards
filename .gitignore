@@ -1,0 +1,28 @@
+# 抓取与渲染的中间产物
+_tmp_html/
+_tmp_hot/
+_tmp_*.html
+_p*.png
+*.pyc
+__pycache__/
+
+# 抓取的原始网页与调试文件（体积大，可重新抓取）
+raw/
+tactics_tools_raw.html
+qq_tft_strategy.html
+s19_comp_cards.html
+themewebsite.js
+tftlib.umd.js
+tftdatalib.umd.js
+
+# 可再生成的阵容规划缓存
+s19_teamplanner.json
+
+# 生成的图片产物
+*.png
+cards/
+
+# fetch log
+daily_fetch.log
+
+!examples/*.png
