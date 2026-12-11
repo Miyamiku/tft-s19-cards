@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import json
+import sys
 import subprocess
 from tempfile import TemporaryDirectory
 from versions import APP_VERSION
@@ -135,7 +136,7 @@ def auto_layout(units, carry):
 
 
 def pending_name(kind, key):
-    print(f"名称待核实：{kind} ID {key}")
+    print(f"名称待核实：{kind} ID {key}", file=sys.stderr)
     return f"{kind}名称待核实"
 
 
